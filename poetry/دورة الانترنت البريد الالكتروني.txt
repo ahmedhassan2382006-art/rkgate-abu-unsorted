@@ -1,0 +1,2786 @@
+et JAM — 
+t j 
+
+
+Um ts 
+
+CE 
+CO TE 
+— * 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+قبل البدء هناك كلمة Y‏ بد منها وهي: 
+ان الانترنت والبريد الالكتروني كغيرها من منتجات الصناعة الحديثة من 
+تلفزيون واقمار صناعية وهواتف خلوية يمكن ان تستخدم بما يرضي الله 
+سبحانه وتعالى ويمكن ان تستخدم بما يغضبه عز وجل فلا بد ان نتذكر 
+دائماً اننا ane‏ لرب جبار منتقم ان صبر علينا اليوم عذبنا fae‏ بذنوبنا. 
+فلنجعل استخدامنا للنت والبريد الالكتروني بما يوافق تعاليم ديننا ويرضي ربنا 
+عسى ان يوفقنا الى ما يحب ويرضى انه سميع مجيب الدعاء. 
+
+
+
+
+
+fs 
+
+
+
+
+
+
+
+
+TES RY! ما هو‎ 
+
+
+LS : gl‏ هو معروف كلمة إنترنت Internet‏ دمج ل International Net‏ وتعنى الشبكة الدولية 
+وهى تعنى ذلك فعلا لأنها تضم أجهزة كمبيوتر متصله مع بعضها البعض عبر أسلاك مختلفة أو متصله 
+بدون أسلاك wireless‏ المهم ليس موضوعنا عن كيفية اتصال الأجهزة ببعضها لأنه موضوع طويل ولكن 
+المهم أن نعلم أن هناك أجهزة تسمى الأجهزة الخادمة Servers‏ وهى التى تخزن بها المواقع والبيانات 
+المتاحة على الخط online‏ باستمرار وهذه الأجهزة غير عادية (عملاقة جدا وقد تعمل لسنوات بدون قطع 
+للتيار الكهربى عنها) وهى المسئولة عن تقديم الموقع أو البيانات المطلوبة إليك. 
+
+
+معظمنا إذن يستخدم الإنترنت للدخول على المواقع, والموقع يتكون من عدة صفحات وأول صفحة تسمى 
+Homepage‏ الهومبيج أو الصفحة الرئيسية إن صح التعبير» هل فكرت یوما ما معنى الموقع الذى 4.8% 
+
+فى المتصفح [Browser‏ سواء كنت تستخدم متصفح من نوع إنترنت إكسبلورار أو Da j ga‏ أو نيتسكيب 
+إلخ » فإنك تكتب عنوان الموقع والذى يسمى URL‏ "يو J‏ إل ge‏ إيرل" وهى اختصار Uniform‏ 
+Resource Larata‏ « المهم أنك عند كتابة هذه الإيرل ستكون هكذا فى هذا المثال: 
+
+
+http://www.islamway.com 
+
+
+الدومين Domain‏ ويتكون على الأقل من جزئين أحد البروتوكولات المخصصة للدخول على المواقع 
+Alii 1 +‏ 
+
+
+^» 
+2 
+
+
+
+
+
+
+هو الانترنت؟ 
+
+
+بالنسبة لبروتوكول http‏ هو HyperText Transport Protocol J--‏ وطبعا معنى بروتوكول 
+معروف يعنى مثل شئ متعارف ومتفق عليه بقواعد معينة؛ المهم أن هذا البروتوكول أساسى كطريقة 
+للدخول للموقع Primary access method‏ وهناك أنواع أخرى من البروتوكولات أشهرها بروتوكول 
+"FTP "File Transfer Protocol‏ 1 يعرفه جيدا اصحاب المواقع .. نصيحة: إذا لم تكثب http‏ 
+المنتصفح سيكتبها نلقائيا بدلا عنك؛ فلا تتعب نفسك 2 فى كتابتها وهذا تحديدا فى المنصفح Internet‏ 
+s sil explorer‏ إكسبلورار. 
+
+
+الجزء الثانى فى الشكل za gall‏ عن WWW www islamway. com‏ ويسمى الدومين وقد بيدأ = WWW‏ 
+"اختصار world wide web‏ " والدومين فى هذا المثال بسيط كما ترى ولكن ما ali‏ بأن ترى عنوان 
+موقع اکثر تعقبدا؟ 
+
+
+
+
+
+
+
+
+(Domain)! الموقع او‎ Ju 
+
+
+http://msdoctors.tripod.com/story/story.htm|! 
+
+
+& o. xl ملف‎ 
+
+
+— الدومين )093 
+
+
+WWW a alan‏ بروتوكول 
+http Story‏ 
+
+
+فى هذا المثال أخذنا صفحة معينة من موقع» وتلاحظ أن الدومين فى هذا الموقع Y‏ يحتوى على WWW‏ 
+وهذا اجبارى فى بعضص المواقع (el‏ انك إذا كتبت www‏ فى هذا المثال فلن يعمل الموقع مطلقا وللاسف هذا 
+غير معروف للكثير من الناس؛ بل إن هناك مواقع مهمة لا تستخدم سسس للوصول إليها كما تلاحظ هنا أن 
+الدومين مكون من Y.‏ أجزاء مفصولين بقتطين وهى الدوت Dot‏ كما نسمع عنها. هذه العلامة (/ ) تسمى 
+سلاش slash‏ وهى فاصل مهم لأنها تنبه alio‏ ستنتقل إلى شئ داخل cac gall‏ ففى المثال تجد /story/‏ 
+ويعنى هذا أنك Jala‏ مجلد folder‏ فى الموقع واسمه story‏ وبعدها تجد story.htm]‏ وهذا ببساطة اسم 
+لملف filename‏ و امتداده html‏ (اختصار62 12119112 (Hypertext markup‏ وهى لغة بسيطة تستخدم 
+فى تصميم المواقع العادية .. طبعا الجزء الأخير قد يكون غامض إن كنت لا تعرف ما هو الامتداد وماهو 
+الفرق بين الملف والمجلد فإن كنت لا تعرف ذلك فرجاء أن تبحث عنها فى أى مصدر يعجبك أو ستجدها 
+فى الكتيب الذى أعددته للكمبيوتر فى المنتدى. 
+
+
+5 
+
+
+
+
+
+= 
+
+
+
+
+
+
+
+2 مهمه اد مي النت 1 
+
+
+قد يكون اسم الملف ينتهى ب htm‏ ومعناه )42 html‏ أيضاء أو asp‏ (اختصار (Active Server Pages‏ 
+او php‏ (اختصار (Personal Homepage tools‏ وهناك العديد من الامتدادات التى تتجدد ياستمرار 
+حسب وجود لغات برمجة جديدة أو تطوير للغات برمجة Ba ge ge‏ 
+
+
+أخيرا ما هو دوت كوم ودوت نت؟ تجد مواقع آخرها دوت کوم com‏ أو دوت نت وهكذاء فما الفرق وما 
+الموضوع؟ هذا سيتضح كالاآتى» إن هذه اختصارات لنطاقات معينه وتعنى: 
+
+
+
+
+
+
+
+
+
+edu —‏ — | اختصار si education‏ للتعليم 
+اختصار Government‏ أى موقع حكومى 
+
+
+
+
+
+
+
+
+
+
+اختصار لاسم uu 9 Egypt ab‏ مصر 
+اختصار آخر لاسم ab‏ وهى السعودية Saudi Arabia‏ 
+
+
+
+
+
+
+
+
+
+محركات اليبحث٠‏ 
+
+
+
+
+
+لاحظ أنه كل فترة bac Lille)‏ أشهر) 55 : تتغير مو اقف هذه الشركات فمثلا شركة جوجل google‏ تميزت بأنها E‏ 
+أكبر محرك للبحث ولكن محرك بحث the Web‏ 011 قد تفوق عليها وكتب عبارته المشهورة (أكثر من 
+نتائج جوجل) حيث أنه يقصد أنه أصبح متفوقا على جوجل ولكن الآن عادت جوجل للصدارة مرة أخرى .. 
+اسف دخلت فى الموضوع على طول .. قبل أى شئ نتفق على هذه الأساسيات: 
+
+
+١‏ الإنترنت هى أكبر قاعدة أو مخزن للبيانات فى تاريخ البشرية كما أننى قرأت قديما عن إحصائية تقول 
+أن كل A‏ ٹوانی يتم افتتاح موقع جديد على النت. 
+
+
+Y‏ - نتيجة للأساس الأول (وهو أن النت أكبر مخزن للبيانات) لا تتخيل إطلاقا أن هناك محرك بحث يمكنه 
+أن يضم كل المواقع والبيانات .. بمعنى آخر وعلى سبيل المثال: Uil‏ الآن أبحث عن موقع إسلامى فى محرك 
+بحث Ja ga‏ وكانت النتيجة أنه موجود عشرين مليون صفحة تتكلم عن الإسلام مثلا .. فهل هذا معناه أن 
+النت عليه ٠١‏ مليون صفحة إسلاميه؟ الإجابة: لاء » بل إن معناها أن قاعدة بيانات الموقع جوجل تحتوى 
+
+
+على ٠١‏ مليون صفحة إسلامية؛ Lal‏ النت عليه كام صفحة تحتوى على كلمة الإسلام فأكيد أكثر ولكن لن 
+نعرف بالتحديد. 
+
+
+- - تتشابه محركات البحث فى الشكل ولكن لا تظهر النتائج فيها متطابقة مع بعضهاء فهذا Da‏ محرك Casa‏ 
+ضعيف تظهر فيه أعداد محدودة من الصفحات وآخر تظهر فيه صفحات أكثر JS)‏ محرك بحث له قاعدة 
+بيانات غير الآخر)» كما أن هناك محركات بحث تدعم لغات متنوعة ومنها اللغة العربية مثل «google‏ 
+web All the‏ ومواقع أخرى لا تدعم اللغة العربية. 
+
+
+LÀ 
+1 
+
+
+Directories مثل جوجل هناك فهارس البحث‎ Search Engines هناك ما يسمى بمحركات البحث‎ - f 
+محرك البحث‎ GN « AVI وكل يختلف عن‎ About.com che Guide مثل ياهو "قديما" وهناك المرشدات‎ 
+المرشدات‎ Lal « فهارس‎ Jala هی مجموعة مواقع مرتبه‎ Directories الفهارس‎ Lal MEP هو الأكبر‎ 
+فهى تقدم المواقع التى ينصح بها الخبراء والمتخصصين فى المجالات المختلفة - لاحظ أنك قد تسمع أيضا‎ 
+ومعناه البحث المتعدد وهذه خدمه جميلة تمكناك من البحث‎ Metasearch أو‎ Multi-Search عن كلمة‎ 
+لقم ةرق اة‎ BÀ ات بحت بالط وھ‎ S jaa Je -— 
+حيث أنه عند كتابة المادة المراد البحث‎ www.dogpile.com وموقع‎ www.metacrawler.com 
+عنهاء فإن الموقع يبحث فى قواعد بيانات المحركات التى تخصصها أنت قبل البحث ؛ فمثلا أنا أريد أن‎ 
+محركات فى نة نفس الوقت وهكذا‎ ٠١ ابحث فى © مواقع ومنهم جوجل وهذا شخص آخر يريد أن يبحث فى‎ 
+banal وبصراحة هذه خدمة ممتازة لمن لا يجد مواضيع كافية فى محركات البحث أو للمواضيع‎ 
+
+
+-e‏ البحث عن موضوع فى النت مثل البحث عن ابره فى كوم قشء فقبل البدأ فى البحث عليك أن تحدد 
+الموضوع الذى تود أن تبحث فيه؛ فهل تريد البحث عن موضوع Sale‏ أم تريد أن تبحث عن موضوع 
+متخصص ودقيق للبحث العلمى؟ إذا كان الموضوع عام ولا يهمك بالدرجة الأولى فابحث بأى طريقة» أما 
+إذا كنت تنوى تقديم بحث علمى وتود معلومات على أفضل مستوى فعليك أولا معرفة المادة العلمية التى 
+تود البحث عنها أى تعرف الفروع التى ستبحث عنها أيضا لأنك ستستبد ستستبدل معانى للكلمات وستبحث عن 
+فروع لتصل للاصل . مثال واقعى: إذا أردت أن تبحث عن أنواع الدراسات فى مجال البحث العلمى فستكتب 
+cH Lille y" types of studies"‏ تجد ما تود الحصول عليه. عندها يمكنك أن تكتب أحد أنواع هذه 
+الدراسات مثل "Descriptive study"‏ وعندها ستجد المو اقع pe‏ تحتوى على هذه الدراسة بل و باق 
+الدراسات الأخرى وهذا يعنى أننا وصلنا للأصل عن طريق فرع أى بحثنا بطريقة غير مباشرة. 
+
+
+8 
+
+
+
+
+
+
+
+
+٦‏ عند البحث عن موضو ع حاول أن تتخيل أنك الكائب الذى كتب هذا الكلام؛ فلا تكثر من البحث مثلا 
+بهذا الشكل: "ما هى الفمتونانية؟" بل اكتبها هكذا: "الفيمتوثانية هی" د ثم ابحث وستجد مواقع كثيرة لتشرح 
+لك لأنه من ضمن خصائص البحث أن يبحث الموقع فى مضمون الموقع وليس متخصصا للإجابة عر 
+الأسئلة (رغم وجود مواقع متخصصة للبحث عن الأسئلة مثل "askjeevs‏ 
+
+
+۷- قد تحتوى ail gall‏ التى ستبحث عنها على معلومات خاطنة وللتأكد من الموقع الذى دخلته موثوق فيه. 
+فعليك مراجعة الرابط we Contact us or About Us or Who are‏ يعنى التى تزودك بمعلومات 
+عنهم» el gall dale y‏ الشخصية أو التى تقوم على أساس أن فرد واحد هو الذى يكتبها تكون غير موثوق بها 
+fis)‏ مواقعى حاليا) لأنها لم يتم مراجعتها من متخصصين» طبعا هذه ليست قاعدة ولكنها غالبا ما تكون 
+دليلك 
+
+
+وأخيرا إن تعبت من البحث فمن الأفضل ومن الأساس الدخول على المواقع العالمية والمشهورة فى 
+
+
+المجالات التى تود البحث عنها حتى تحصل على أسرع الأخبار منهم» وهذا استعراض سريع للمواقع الى 
+مكلك ليحت من خلاليا: 
+
+
+www.altavista.com ‘www.yahoo.com + www.alitheweb.com ٠ www.google.com 
+www.dogpile.com « www.askjeeves.com + www.about.com 
+
+
+2 
+2 
+
+
+| | — e : 
+
+
+يدا البحث:٠‏ 
+
+
+
+
+
+بعد أن تعرفنا على أساسيات البحث على النت» نبدأ الآن بالبحث فى أكبر وأقوى محرك بحث وهو "جوجل 
+cota 'eoogle‏ يتميز بكير iae‏ بياناته وشو عة بحقه وكذلك فهو محرك بحت نزيه ولا يفضل شركات 
+على شركات إلا بحسب الأهمية (وخصوصا أن محرك البحث "ياهو" Lala‏ يعطى الأولوية CAS LXI‏ ومن 
+
+يدفع أكثر) كما امتاز بالدقة العالية فى البحث بحيث يقدم لك المادة المطلوبة إلى حد كبير بالشكل الذى 
+تتوقعه .. طبعا طريقة البحث هنا iG‏ مع أى محرك بحث آخر» وعلى حسب آخر نتائج وجدت أن محرك 
+البحث (alltheweb «yahoo , altavista)‏ يعملون كفريق واحد ولهم تقريبا نفس النتائج» Li‏ جوجل فهى 
+
+
+منافسة من جانب آخرء لذا إذا أردت البحث فى محرك آخر غير جوجل فاختر محرك واحد مما سبق لأنهم 
+متشابهون جدا. 
+
+
+المهم عند فتح الموقع جوجل فى المنطقة العربية سيظهر هذا الشكل كما فى صورة d‏ 
+
+
+— 
+
+
+| بحت Google‏ | ضربة حظ uode‏ 
+€( البحت في الويب CT‏ البحث في الفئة العربية صورة )1( 
+
+
+لاحظ هكذا تظهر الصورة فى المنطقة العربية فقط! وهى التى تعنينا حاليا لأن الشرح سيكون عربى. 
+
+
+أولا البحث فى ألويب: وهنا فى الصورة معناه أننا سنبحث عن موضوع أو مقال معين وستلاحظ وجود 
+دائرة لتختار خلالها إما البحث فى الويب (الشبكة) أم خلال المواقع العربية فقط. 
+
+
+
+
+
+
+
+
+
+aem n c WI ae deb ny DT لاحظ أيضا وجود الزر‎ 
+Tm feeling lucky حط أو‎ ia pens ولذللك سيت‎ Aida العمارة مابعا ليست‎ —— 
+
+
+اذا أردت أن Gad‏ عن كلمة واحدة Jal)‏ كفاءة من البحث عن جمله) ولتكن كلمة Islam‏ فستظهر نتائج 
+لمواقع ومنها الشكل التالى )9-2 ) aX B‏ 
+
+
+Islam Questions & Answers VVebsite 
+
+Islam Questions and Answers -- visit Islam Questions and Answers to 
+get ntelligent, authoritative answers to questions about Islam 
+
+www islam-qa. com/ - 12k‏ - سخة Gano‏ - صفحات مشابهة 
+
+
+(2) صورة‎ o o 
+
+
+ومن خلال ald YI‏ على الصورة سنتعرف على الآتى: 
+
+
+رقم ) )١‏ هذا عنوان الموقع الذى بحثنا عنه وعند الضغط عليه ينقلنا إلى الموقع المطلوب وإذا أردت أن 
+
+تفتح الموقع فى صفحة جديدة لتتصفح بقية نتائج البحث فاضغط بالزر الأيمن للماوس على الرابط باللون 
+الأزرق LS‏ بالصورة ثم إختر window Open in new‏ و هذه bande‏ فى حالة Ja)‏ أردت فتح أى وصلة 
+link‏ فى صفحة جديدة. 
+
+
+رقم (Y)‏ هذا وصف للموقع حيث أن هذين السطرين يوضحان جزء من مضمون أو محتوى الموقع لتعرف 
+إن كان هذا الموقع الذى تريده أم لاء وفى هذا المثال نفهم أن الموقع الذى أمامنا هو موقع يهتم بالرد على 
+الأستلة فى مجال الدين الإسلامى وهو موقع مشهور بالمناسبة ويسمي موقع الإسلام سؤال وجواب. 
+
+
+رقم (Y)‏ الصفحات المشابهة تعنى أن جوجل سيبحث عن الصفحات الأخرى التى تحتوى على محتوى 
+متشايه لهذه الصفحة فقط. 
+ii‏ 
+
+
+
+
+
+رقم )1( نسخة مخبأة Cached‏ ومعناها نسخة مخزنة على أجهزة كمبيوتر شركة جوجل بمعنى أنه عند 
+اضافة هذه الصفحة ۴ قاعدة بيانات جوجل» فة فقد احتفظ أحد أجهزة الشركة بهذه الصفحة (مفيده لسرعة 
+استعراضها مرة أخرى) ولكن هذه الصفحة المخزنة قد لا تتشابه مع الصفحة الفعلية الموجودة فى الوقت 
+AEN‏ مثال: اذا أضفت صفحة من موقعى إلى جوجل فى عام ٠٠٠۲‏ ثم بحثت عنها ووجدها بعد ذلك فى 
+عام ٠٠١ ٤‏ وضغطت على النسخة المخبأة فسأجد الصفحة التى وضعتها عام ۲۳ طبعاء ولكن اذا 
+ضغطت على العنوان LS)‏ فى رقم (Y)‏ لفتح الصفحة) فإننى قد أجد الصفحة تغيرت لأننى أزود بمعلومات 
+a sl‏ بتغيير التصميم وهكذا .. حسنا ما فاندتها لى؟ لماذا يعرض جوجل النسخة المخباة لى؟ ستستخدم 
+النسخة المخباة فى حالة عدم فتح الموقع معك لأى سبب فقد يكون الموقع تعرض لهجوم أغلقه أو عطل فى 
+الأجهزة الخادمة فلم يعد يعمل؛ فالنسخة المخبأة ستفيدك بالوصول للمعلومات قبل دمار الموقع. 
+
+
+رقم )2( عنوان الموقع (الإيرل (URL‏ وهو موضح باللون الأخضر 
+رقم )1( مساحة هذه الصفحة بالكيلوبابت (فى هذا المثال مساحة الصفحة كانت ١١‏ كيلوبايت). 
+
+
+حتى الآن كل ما قلته معروف» ولكن يمكنك اتباع الآتى: : 13 أردت البحث عن جملة بعينها بدون أن يتغير 
+حرف gin‏ مثل هذه Alaa‏ حاول أن تكون ايجابيا »اذا بحثت بحت عنها بهذا الشكل فقد تجد كلماتها مبعثرة؛ فاذا 
+
+
+رط + 
+
+
+سد 
+
+
+
+
+
+
+
+
+أردت أن تبحث عنها بالكامل فاكتبها بين علامتى تنصيص "" فتصبح هكذا "حاول أن تكون إيجابيا" 
+وعندها ستظهر النتائج للجملة كاملة» ومن الممكن عمل خليط أى جملة مطلوبة بالكامل وأخرى لا فى نفس 
+الوقت كالتالى: "حاول ان تكون إيجابيا" عمرو خالد وهنا سيلتزم جوجل بالجملة بين العلامتين أما جملة 
+عمرو خالد فستاتى فى أى مكان فى نتائج البحث ولا يشترط وجود جملة عمرو خالد على بعضها أساسا. 
+
+
+الآن سنرى إمكانيات أخرى للبحث ولو أنى أفضل عدم الإستطراق إليها لأنها موجودة بشكل أبسط فى 
+جوجل كما سنرى فى صورة (Y)‏ 
+
+
+يمكنك Lad‏ استخدام الرمز + بين كلمتين لضمان ظهورهما Lae‏ فى النتائج؛ والرمز - لعدم ظهور الكلمة 
+التى تليها ولكن بشرط وضع مسافة قبل أى رمز منهما. مثال: (صناع +الحياه) 
+
+
+هناك أيضا ما يسمى ب Boolean‏ أو ما يسمى البولين وهو يعنى استخدام كلمات مثل or , not‏ , 20 فى 
+البحث» كيف؟ 
+
+
+and 418‏ للربط بين كلمتين مثل فكرة الرمز e‏ 01 يعنى يبحث عن أحد الكلمتين فقط› not‏ يبحث عن 
+الاولى ويتجاهل الثانية وتساوى الرمز = 
+
+
+نترك هذا الموضوع الشاق لنراه أسهل فى الصورة التالية: 
+
+
+I chs جسيم‎ glas iege quis 
+من هذه للكمات‎ V نسنوي‎ 
+
+
+Aa s ز4‎ — ie oam dnd ET 
+
+
+
+
+
+
+
+
+d — d) Labani 5 Cun. d ومح‎ 
+
+
+a‏ ⸗ — لاحت س Camel dake‏ فى 
+
+
+tahoe iv NV 5 
+
+
+)3( صورة‎ 
+ETE ge اوقم‎ lan من‎ mA ست |-] عن‎ ik as 
+
+
+h. # t pis — غن‎ i 2 he QU ^y e ^ © en وبي‎ & £t 
+
+
+
+
+
+يظهر هذا الشكل عند الضغط على "بحث متقدم" فى أول صفحة وهذه الصفحة هى المفتاح الأساسى للتحكم 
+فيما تريد ان Sed‏ كما ترى يمكنك التحكم فى ase‏ النتائج التى ستظهر فى كل صفحة من الصفحات وهى 
+فى الصورة الحالية = ٠١‏ نتائج» كما يمكن تحديد الجملة التى تريدها كما هى (فكرة علامتى التنصيص) 
+بواسطة الخانة الثانية التى تقول تحتوى هذه الجملة .. أما تحتوى على أيا من الكلمات وخانة لا تحتوى على 
+هذه الكلمات فهى نفس فكرة البولين ولكن مبسطة وبدون أن تربكك. كما ترى فى الصورة يمكنك تخصيص 
+dal‏ الصفحات التى ستبحث عنها وهى ممتازة لتضييق نطاق البحث ... 
+
+
+Li‏ أخطر وأهم شئ فى هذا الموضوع فستجده قى السهم الأحمر والذى يشير إلى أنواع الملفات التى تود 
+البحث عنها .. فصفحات المواقع العادية تستخدم htm] AH‏ وهى نوع ملف أو امتداد لملف .. فكر مثلا أنك 
+تريد كتاب إلكترونى؟ g gila‏ هذا الملف؟ نوع هذا الملف هو pdf‏ وهو موجود فى مكان إشارة السهم حيث 
+انه عند اختيار هذا النوع وكتابة ما تريد البحث e‏ فستظهر أمامك نتانج البحث عبارة عن الكتب 
+الإلكترونية المتاحة بالمواقع المختلفة بكل سهولة .. بل والأفضل من ذلك أنه من المستحسن عدم فتح الكتاب 
+حتى لا يستغرق وقتاء بل قم بحفظه مباشرة» كيف؟ حسنا أترى صورة (Y)‏ والرقم ١‏ الذى يشير لعنوان 
+
+
+"4 
+14 
+
+
+
+
+
+
+
+
+الصفحة باللون الأزرق >> اضغط dale‏ بالزر uo‏ للماوس واختر e Save target as‏ اختر مكان على 
+جهازك لتحفظه خلاله... يمكنك من خلال أنواع الملفات ايضا البحث عن ملفات من نوع doc‏ وهى تفتح 
+ببرنامج وورد وملفات من نوع ppt‏ وهی تفتح ببرنامج بوربوينت وغيرها. 
+
+
+i5 
+
+
+إمكانيات اخرى: 
+
+
+بالنسبة للصورة رقم (Y)‏ فقد بحثنا خلال الويب فى جوجلء ولكن تبقى امكانيات له فى البحث عن الصور 
+خلال jga" Ala gi‏ " وكذلك هناك "المجمو عات" groups‏ وهی مفيدة للاغراض التجارية أكثر AN‏ 
+تبحث خلالها عن امتدادات لمواقع مختلفة Ca)‏ دوت ca A‏ دوت انفو .الخ( .. أما الدليل Directory‏ فهو 
+مهم لأنه يرتب لك المواقع حسب المجالء فمثلا مواقع الرياضة على ناحية ومواقع التجارة ومواقع الطب 0 
+
+
+rel 
+
+
+وهناك نقطة مشتركة بين جوجل والكثير من محركات البحث وهى "البحث فى نتائج البحث" Search‏ 
+within current results‏ بمعنى أنك تبحث عن شئ معين وليكن مثلا "السد العالى" >> ظهرت نتائج 
+البحث بكل الصفحات التى تتحدث عن السد العالى عندها يمكنك كتابة مثلا: "نهر النيل" وتضغط على 
+"البحث فى النتائج الحالية" أى لا نضغط على زر بحث هذه المرة ... وفائدة البحث فى النتائج هامة لأنها 
+تضيق نطاق بحتك بين الكثير من الصفحات. 
+
+بقى أن نعرف أنه غالبا ستجد فى محركات البحث هذه الكلمات Yellow pages ,white pages‏ وحيث 
+اننى لم ادرس فى كلية تجارة فإننى لا أعرف معنى yellow pages‏ لأنها تخص رجال الأعمال والعاميلن 
+فى مجال التجارة (أى تصلح لكل من يعمل فى هذا المجال) أما white pages‏ فهى للمستخدم العادى 
+وعادة تكون اوراق علمية مجانية» ومن مميزات جوجل وجود رابط يسمى (تلميحات البحث) وهو يعرض 
+لك باللغة العربية كيفية البحث الصحيح والدقيق من خلاله. 
+
+
+
+
+
+
+AI‏ شئ عند بحثك عن موضوع باللغة dy pall‏ فاحرص على تبديل الكلمات التى تحتوى على همزات وياء 
+وألف لينةء فمثلا إذا أردت أن تبحث عن: "لكى أصبح ذكى" فستضطر لكتابة هذه الجملة بأشكال متعددة 
+للوصول لأفضل النتائج كالتالى: "لكي اصبح ذكي" 6 "لكى أصبح ذكي" ..الخ OM‏ جوجل يفرق بين الألف 
+هكذا "I"‏ وهكذا "أ" وبين الياء هكذا "ى" وهكذا "ي"., كما أن جوجل يلتزم بالكلمة التى كتبتها حرفيا 
+عكس البحث خلال الكمبيوتر ففى البحث فى الكمبيوتر عن ملف مثلا فيكفيك كتابة أو ۳ أو ٤‏ حروف 
+وسيعرض لك الجهاز كل الكلمات التى تكمل هذه الحروف .. أما جوجل فلا >>مثال: إذا بحثث فى 
+الكمبيوتر عن "اسم" فستظهر ملفات بهدا الشكل متلا Ten‏ اسماء» A‏ أسمهم» أسمر s‏ أسمنك» 
+اسمهان» اسمعء اسماعيليةء اسماعيل" وغيرها مما سيتوافر على الكمبيوتر أى المشتقات» أما daga‏ فلو 
+كتبت "اسم" فلن يظهر فى النتائج إلا ماكتبت حرفيا يضمن لك الدقة فى البحث. 
+
+
+فى النهاية؛ هناك أيضا شريط أدوات Ja ge‏ ليساعدك على البحث؛ ويمكن تحميله من خلال موقع جوجل 
+(غالبا فى قسم "كل ماتحب معرفته عن جوجل") ... 
+
+
+وبرنامج صغير جدا من جوجل (بديل لشريط الأدوات) يجعلك تختار الكلام الذى يعجبك من أى موقع 
+(تحديد الكلام بالماوس) ثم تضغط كليك يمين وتختار Open Selected URL‏ 
+
+
+وهذا البرنامج الصغير جدا تجده على الوصلة: htto://www.vipnews.org.uk/regoogle.exe‏ 
+
+
+
+
+
+
+
+
+Yellow pages 
+
+
+White pages 
+
+
+
+
+
+
+
+
+—————— — — 
+n 
+
+
+
+
+
+
+
+
+بدء تصفح الانترنت 
+
+
+
+
+
+جانب 
+
+
+من الخطأ تسمية مو 
+بمحرك البحث لأنه UI‏ 
+
+
+توفير خدمة البحث yl‏ انه 
+
+
+يحتوي خدمات اخرى ô‏ 
+من بريد الكترو Fer‏ 
+الاخبار والخرائط كما سذرى. 
+
+
+لبدء تصفح النت ننقر نقرة 
+
+
+مزدوجة على الايقونة 
+الصورة المجاورة من 
+المكتب 
+
+
+^ 
+
+
+n 
+
+
+
+
+
+
+
+
+
+
+
+te 
+
+
+— 
+
+
+Google - Windows Internet Explorer provided by Yahoo! 
+
+
+— — 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+iGoogle‏ | جيل الدخول 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+البحت: © قي الويب O‏ مدمات بالئمة O Say eld‏ صعمات من الامارات المربية المتعدة 
+Google ae sad‏ مترتر باللمات: يارسى English Reĝ‏ اردو 
+
+
+Google.com in English - is Google معرفه عن‎ cans البرذامج الإعلاني - كل ما‎ 
+
+
+©2010 -الخصوصيية 
+
+
+Google - Windows Internet Explorer provided by Yahoo! 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+الامارات العريية المتحدة J‏ 
+
+
+
+
+
+
+
+
+
+
+
+
+موقم وزارة النفط العراقية 
+
+
+4 English BT عتوفر باللمات: يارسى‎ Google ae النطاق‎ 
+
+
+البزنامج الإعلاني - كل la‏ تحب معرفته عن Google‏ هنا - Google.com in English‏ 
+
+
+
+
+
+
+f Gmail: من‎ $2355] T 43> Google Windows Internet fxplorer provided hy Yahoo! 
+
+
+O< sx a m 
+
+
+
+
+
+
+
+
+البريد الإلكتروني على Google 4a‏ 
+تقوم Ds Gmail H+‏ فكرة جمل البريد الإلكتروني أكثر سبولة وفمالية رفائدد بل وتممله عمتمّاء ولا عجب. فإن xx Gmail He‏ يما يني: 
+
+
+Google gre nn. 
+
+
+أصبح من الممكن إبتاء الرساتل عير المرعوب فيها يميا عن متدرة الواره بنضل تتتية Google‏ المبتكرة. Il . Mew‏ — 
+
+
+
+
+
+
+
+
+
+
+
+
+على |o M d‏ 
+بحت سريع pat@example com‏ 
+استهدم هدمة بمت Google‏ للعثور حنى الرسائة A‏ تريدها aia‏ بصرف النظر عن تاريخ إرسالبا أو تلتبها. كلمة المرور: | — 
+——— 
+قدر كيير من — [] الاحتداظ et‏ الدعول 
+تجاوز السعة 981129 7478 ميجابايت (رأكثر) من التعزين المماتي. —— 
+
+
+هل أنث جديد في tGmail‏ إنيا حدمة ine‏ وسيلة 
+| 
+
+
+| اعت 2( 
+— 
+
+
+
+
+
+
+Ia fF ashaced.com Customised Web Search 
+
+
+
+
+
+
+
+
+https. ^ google.com «ee fm 
+
+
+
+
+
+
+
+
+Un ومكنه كمجيل للاخول‎ «Google حساب في‎ dd الاخری إذا کان‎ Google chase و‎ Gmail مدعلا الى‎ dle Google فى‎ Siaa 
+
+
+البدء في استخدام Gmail‏ 
+
+الاسم الاولا: ل 1 
+
+لسم العاتلة: 4 
+
+agent. corm PRS الذي‎ desi سم تسج‎ 
+
+
+۷ الاسقاط chante‏ الدخول 
+17 سكين سمل تاريخ للوجب ce]‏ المزيد 
+
+
+الصفحة الرتيسية de I‏ < قر بإعداد Google‏ كتصفمه الركسيه الاقراشرة للداسة جي. 
+a‏ 
+
+
+Ld eel برجامج‎ — * — 
+
+
+سؤال الامان: حكر سوالا... 
+
+
+اذا كنت د سيت LAE‏ ألسر. هدتطك ماله الموات عن سوال الاما إعرف المزيد 
+
+
+1 $ * t 
+الست‎ om . a. à 
+— d Lane ple ina A 
+
+
+جمري PEL Vana‏ حال و امهائك مشقال ام pd E aad‏ الا ناكف عنوار 
+
+
+T‏ بد الكتروني أحرء al eMe‏ هه cays} ie i6 dal‏ المزد 
+الدوقع الجغرافي: (Nederland) lata‏ 
+التحقق من صحة selami‏ لكتبه الأمزف الكي تراها فى السمورة aid‏ 
+TTT TTT internet [Protected Mode: OFF Ea- [RIOR - ;‏ ' 
+
+
+trie] Pe. | @ حسيت‎ mu cttm | esr 8 anm = 6 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| 
+RAKAN 
+
+
+
+
+
+
+le - Windows Internet Explorer 
+
+
+google.com. =: ort [Neve Account service :اا سير حوس‎ imal. google comfmealiie-11-15e972436929509962f 80695000e402 ”بت‎ I 
+
+
+17 الامتفلظ a‏ الدخول 
+oe ۴‏ سوق اروم الوب إعرف ad‏ 
+
+
+ag ad al ied jii dui JE كالسقمة‎ Google للصفحة الرئيسية الافتراضية 7 قر جإعدلا‎ 
+
+
+— ادف يله فى براحم‎ uad ji لأرئيسبة‎ dol 
+سؤالا...‎ ad الامان:‎ ios 
+
+334i cayo] bi tl eee ملك المولب‎ tan اذا كنت ف سسبت كامه السلء‎ 
+pee ee) الجوابج‎ 
+eh pip ibl جريد الاسترداد‎ 
+
+
+ps‏ استسال هذ! ul‏ للات من Siti, lus‏ سبث MAE‏ كت ا قك عار 
+dite. nl oai ay‏ تررك هزم oiii‏ عة إعرف yi‏ 
+الموقع الجغر (Nederland) Ia zl‏ 5 
+
+
+النحقق من صحة الكثمات: ea‏ الأعرف التي ALS‏ في sell‏ 3 
+AMES‏ 
+Br UU‏ 
+
+
+a‏ الأسرف dy what yl‏ لأكيبرة واللصعيرة 
+
+
+didi en Aans ing‏ من lad St Google han cades‏ اعاء RE‏ شی aui‏ کل ماکرو)» وراج تروط 
+
+
+— mb تول سعمة طهر عدما‎ e 
+
+
+
+
+
+ضروط الخدمة لدى غوغل أعلا بك في غوغل ! 
+1. علاقتك بغوغل 
+1-2 ها لم يتم الاتغاق Like‏ مع غوغل على Ai‏ ذلكء سوف تتضمن 
+
+
+LE‏ ہا "م SII‏ لاھ ہک اف — ا کے مد idin‏ لے س کک 
+
+
+7 Gmail - Inbox (1) 
+
+
+ew heips os 
+
+
+
+
+
+
+
+
+
+
+
+j Favortes — po Gmel - Inbox (1) - mosteriraq@pnal.com 
+Gmail | Calendar Documents Photos Reader Web more» lolo koko - $t 
+Gmail [ Search Mail Search the Web Siusseuchassns 
+
+Hey, this Is important: If you ever lose access to your account, you can send password reset info to Jologyniversity.com. This address is correct | Update this address 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+8 Archie | Reportspem | Delete Move toy | Labelsy X. More eckonev BEES ain 1-6 6 
+Live Health Club Action Required: Update your BMI. Gli Emol | Mak Spam Mello Mustafa, Wo been guile a while since you gol upcates 12/710 
+Google Buzz Important Information about Google Buzz Class Action Settlement - Googie rarely contacts Smal acere via emad, ul we are ؟‎ 11/30 
+mustafa sadiq CompTIA SmartBrief from mustefasadiqS4@yahoo.com - Click hers for welête eor hip wwe smanbref conv cento e 10/21/10 
+LiveHealthClub Man Loses 17 Pounds in 5 Days - The GM die! is a popular Internet Lore. It was supposedly was developed for employees and 8/12/10 
+Shanna Kent Activation Required... Mustafa, Shanna bere You're almost thare- click the link below right now to confirm your 208/10 
+Al Nazaha الاح للعؤيل‎ EI بسر اق لأرسمن للرعيم الاح‎ 715/0 
+
+
+Make free calls through 2011 
+
+
+e lolo koko 1 ! | More actions Refesh on (0 $-6of6 
+Set stbtus here X Enjoy another year of free calls to the U.S. and ————————————————— 
+& Call phone Canada, or call abroad at insanely low rates. ikers 10 you ncowingo 
+oilnazaha 
+
+Tryitnew Learn more 3u are currently using Û MB (0*5) of your 7558 MB. 
+Invite a friend = rd | turn off chet Hum off buzz | older contact manager | basic HTML. Learn more 
+
+
+Gie See TUE Googie - Tenna - Privacy Paley - Duzz Privacy Paley - Goodie Home 
+
+
+z 
+prt] | TTT TT | Mu emet | Protected Mode: OFF HaT ^ne v 4 
+
+
+trum] Gp mascara, | nm m ferm | ow | eer a do ime 
+
+
+
+
+
+
+
+
+اك 
+
+
+
+
+
+
+
+
+
+»داعا 
+
+
+— er ja . ——— e 
+| is x [5 4shared.com Customised Web Search Lr 
+
+
+ru d: Update your AML - moet eni argomal com 
+- — goog — — — — 
+ع مم‎ Tak Hob 
+<r Favortes fv] Gmail - Action Required: Update your BMI - moatenira... 
+Gmail Calendar Documents “Photos Reader Web more - 
+
+
+Gmail Seach Mail Seah ihe web tt en 
+Mail E | — om a $i popular stories - C 52 x 
+
+
+Tasks « Backio Inbox Archive Repotspam Delete — Movetov Labeisv — Moreactionsv — — — tare Weed 
+Action Required: Update your BMI rto» |x 
+
+
+Inbo: Live Health Club to me 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+^ 
+
+
+lolo koko~ V 
+
+
+
+
+
+
+
+
+shes getads 1227/10 + Repy ~» 
+E ^ SS vist. Da li. $ 
+tec: E md Weight » 
+
+
+
+
+
+
+
+
+
+6 morev Hello Mustafa, 
+Chat - — 105 been quite a while since you last updated your 
+ee BMI. 
+
+
+
+
+
+You are requested to BMI updated time to | 0 
+eto ا‎ Anang eae ١ 
+
+
+
+
+
+- Carrie 
+Invite a friend + LiveHealthClub.com Fitness Assistant 
+
+
+| | What is BMI ? 
+
+
+Send ما‎ | 50 left "CU BMI عر‎ a messure of whether youre a hestthe 
+weight for your nent 
+
+It can indicate whether youre at raisad risk of the 
+seriis health problems that are linker! to being 
+Ove Wwalght, such as type 2 diabetes heart disease 
+ard cortar cancer 
+
+
+Click here to update your BMI right away, 
+Manage Mell notiticalions Privacy Policy Terms and Conditions 
+If you no longer went to receive these e-mois from Live Health Club, cick here. 
+
+
+| Reply "+ Forward 
+
+
+TERRENUM | mmn — — 
+ps — Ban. ) moni ooge.. | j son T 
+
+
+
+
+
+a 
+FUT مسو‎ Protected Mode: of = Da [AR > 
+
+
+nja wy EM a 
+
+
+
+
+
+3 EXE D dsbored.com — 8 * i 
+
+
+
+
+
+
+
+
+
+
+
+nai f‏ هت عرصي 
+
+
+— 
+
+
+البرنامج الإحلاني .كل ما تحب معرقته عن Google‏ هنا 
+
+
+201١ © 
+
+
+
+
+
+
+
+
+
+
+
+Enn 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+12 
+H بت‎ 1 
+be | 
+١ 
+LE T VCI SEE ESL Tm A 
+مم هت‎ —— — 
+
+
+
+
+
+
+
+
+vax) Gmail <4! rf Ae Gau! BIA ويب صور‎ 
+
+
+| Google خرائط‎ 
+
+
+
+
+
+
+
+
+
+
+
+Google Maps is also available in English. | 
+LIE | 
+Google التجاري على خر ائ‎ dina ضع نشاطك او‎ | 
+
+
+
+
+
+
+
+
+__ 777 PEA a 
+رود حول‎ a ete: n name aM 
+d CUR | 
+
+
+
+
+
+NIE IP — 
+
+
+
+
+
+
+"5 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@ عكرب‎ Yahoo! - Windows internet Explorer 
+— — — 
+e... 7 € * e ith itii — 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+fie Edit View Favorites Tools Help 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+سحيل الدحول مب ندم oo‏ اتتسحيل cl ja‏ الصفحة + 
+
+
+اليوم - 2011/04/6 stan‏ العراق v‏ 
+الأحوان apai‏ أوقاب الصلاة 
+
+
+الحاليه نوت 
+
+
+- 21°C X 
+
+
+
+
+
+
+
+
+
+
+m 
+
+
+» 
+
+
+
+
+
+"أبو جلابية" يطغى على أزمة الزمالك والإقريقي 
+
+لمع aos‏ "الراجل sd‏ خلابية” فى thew‏ المجتمع © الزمالك يتبرأ من bight‏ 
+os Sl‏ بعد ظهوره كي أزمة صاراة الرمازك 1790 اقتحام SGAM aia‏ ولول 
+والاكريفي التونسى Quan"‏ للرئاسة” * ظهور للراحل gf‏ حلابية 
+
+
+"5 
+
+
+
+
+
+UG $622‏ معربى. “شفيق کات القذاقى بقلل | 
+pi‏ ضحة يساعد “Byes‏ من استقالة كوسا | 
+| 
+CIRI S 24-2‏ | | 
+i i‏ | 
+ju»!‏ العالر vitac!‏ الرياصة ? | 
+
+
+لبييا تعين 1555 حديداً للخارجية 
+
+قال مسؤوف ast‏ كير SUM‏ إن الحكومة الليية عيت صد 
+العاطى العبيدي الأزمة تتعمق 
+
+kl! *٠‏ وعشرات الجرحى بقصف مصراتة 
+
+
+
+
+
+* ليبيا: ظهور مغاجئ GULL‏ القذاقي الأب والابن 
+
+dual ٠‏ لدمشق: على العادة أن يتسموا بشجاعة أكثر من الشعوب 
+
+* الحزائر تقول القاعذة تعرز وجودها كي ليبيا 
+
+baad تورة‎ ast) US yp القرضاوي بذعو‎ * 
+
+Se E" 
+n 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+vi ty | x | 39 as^ered com Costomcez Vet Search p 
+
+
+
+
+
+iy Favorites J - بو‎ egesta Yahoo! od YouTube - الام‎ oh .تروع‎ E RE ل‎ ERR T 
+— — * itis ee xx o سيو‎ ——— 
+— ^ مکیوں‎ Yahoo! مرحنا نك فی‎ 
+هل رمتاع مسراعزة>*‎ Spc bed Qype 
+
+
+
+
+
+المزند مى مواقع Yahoo!‏ 
+
+
+alee‏ 2# تحرير 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Yahoo! Mail: The best web-based email! - Windows Internet Explorer provided by Yahoo! 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Sign in to Yahoo! 
+
+
+There's a new master of the digital ^ 
+universe. YOU. rie dior a 
+Welcome to the new, more-personal-than-ever Yahoo!. 
+
+
+* Add whatever sites you love to the new Yahoo! homepage Y ahoo! iD — 
+* Connect, do, and share more with Yahoo! Mail. | 
+
+» Do more with results you find on Yahoo! Search. (eg. قدت‎ yan. canm 
+- Take your favorite things on the go with Yahoo! Mobile. Password — 
+
+
+
+
+
+
+
+
+[C] Keep me signed in 
+(Uncheck if on a Shared computer) 
+
+
+Sic " 1 
+
+
+iI cant access my account | Help 
+
+
+
+
+
+Don't have a Yahoo! ID? 
+Create New Account e 
+
+
+Copyright © 2010 Yahoo! Inc. All rights reserved 
+Copyright/IP Policy | Terms of Service | Guide to Online Security | Privacy Policy 
+
+
+— 
+
+
+torred Web Search 
+
+
+م — ——— 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+With a Yahoo! Account, get free email and other leading web 
+services. 
+
+
+Gender + Select Ona - v 
+
+Birthday -Select Month- — v 
+
+Country Iraq X 
+Postal Code 
+
+
+3 | 
+| 
+| 
+| 
+
+
+Select an ID and password 
+Yahoo! ID and Email @ yahoo.com v — Check 
+
+
+Password 
+Re-type Password 
+
+
+| 
+
+In case you forget your ID or password... | 
+Ahtemate Email (optional) 
+
+Secret Question 1 - Select One - ~ | | 
+
+Your Answer 1 | 
+
+Secret Question 2 - Select One - - | 
+
+| 
+
+i 
+
+
+Your Answer 
+fy cocking the "Create My Account” button béiow, | certify at [Nave réad and agree to the 
+Services to Gtiver product features and reiévAnt advertaing. 
+
+
+Pokcy | Terms of Serves Gute tz Ordre Security | 
+— ETR @ internet | Protected Mode Off 
+
+
+
+
+
+Copyright € 2011 Yahoo! Inc. Al gis sesecved Copyright'IP 
+
+
+
+
+
+
+
+
+
+
+
+
+م رش اس ا ا سم سات — 
+
+
+
+
+
+| 3 — — — WB — 1 — Son —— 24 E EE 
+Ad ADBALig JNO 225 vonmuoju INGA 260 22A MOY PHONE 3)00; WIND OL FPE KY UO UOHBULIO; u UDR IOd [33405 SAM ILON 
+Agsserqun wogayy HOUT je 129/004 €u3)39 جياه‎ UPA UOQEIOQOROO u pedoje^ep ASOOUNDQ vOuirague^ epo?) 
+Aqan33S HUO O BPIND | WPS JO suu! | AO aAYBuAdED PAULIE SHISU My 2u i009 A. £107 9 10694802 
+
+
+'se2ueiejaig Bunexiey p3 UIS Jo 30-140 01 95002 OSIB UE NOA 58185 PUR Sionpold 
+JOOUBA NOE 9^i923J nok SUOREBDIUNLULUOD JO S9JoD9j82 31} SZILUIOISND pue 13/3 :Se2usJajeid Dunexeyy INOA 
+s92u219je14 Dunexrew 
+
+
+~ 
+
+
+AA eae et ee) يك *جن‎ ee 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+you samsuy Ay 
+
+
+&SJeununs pooupiiu» 
+JnoÁ puads nod pip sJauM uogsenr Aunaes Z 
+peulueuou Jamsuy Ay 
+
+
+49pun s1uoAgj jnoÁ 
+JO SWEU 1511} SUN S! EUM LONSEND Ajun2es `| 
+9961 ‘tz Jeqomo AEPUHIG 
+Wo? امورو‎ © ejejsnu [reu away 
+
+uo»'ooue AH zcbipesejesnul Hewa v إن‎ jour, 
+390349493 9Jninj 10} 308/0 3/85 B ui 
+Uoneuuoju sig] des pue wud eseejg 1! 19670) NOA 3525 ui 0550 
+JnoÁ 39594 0} PUB |OOUEA 01 U! UBIS O} UOnEUUJOJUI SIL peau IM NOA |. 
+
+
+DUI 5 T T E Š * ^ 
+ا‎ T 1L LENA RA 0100077 = 
+
+
+jiwa BIA noÁ 011135 4 — uoneuuuuoo v 
+jeseysni *suone[nje1buo 3 
+
+
+(uOOHYA | 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+jer Cage E. 
+
+
+"NEST aote 
+Wax xe 6 
+
+
+
+
+
+Mae — ^0 من‎ — MU her — — LI Ona mA — — ee 
+tamar us — — — — — — — — 
+— — — — eea, — — ce mee fe s ce — TRI er 
+
+
+| i 
+| à NOY AN | J^ 
+| 
+
+
+terer LT 
+DA AIG ECOL OE? NOSE OMS SET LL 770: DO, BIC AT 70009 UE 
+EA EE COPE EOS a CHUTE OORA Pra EL 
+
+
+| | 
+| | ممما‎ ease a Tg secus apoo duran) | 
+| 
+
+
+
+
+
+4 Qe such, مر الوم‎ SUNL) ua A | eec OS 
+
+
+` poms sed 20 Qi nof pahang nof ese uj 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+AGAM 
+
+
+— —— = - - چ Si‏ — — : عد —— — | -~— i‏ م 
+P Sa g — — — —‏ 
+
+
+
+
+
+
+
+
+i~ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+25 View — a Help 
+j Favorites @ Yahoo! Mail mated) 0 
+
+
+
+
+
+"YAHOO! MAIL Hi, Mustafa > | @ Available e | Sign Out Yahoo! | Games 
+
+
+
+
+
+
+New! Introducing an easier way to stay in touch with friends and 
+
+
+
+
+
+
+
+ARIA family, right from here! 
+If inbox (1) | E Stay updated with what they share online. Learn more 
+X3 Drafts [ Get their emails prioritized in your Inbox See how 
+i5 j, Never miss their birthdays - you'll get convenient reminders! 
+f Spam Empty 
+Y Contacts Add Mustafa * M * is how you will be seen on Yahoo!, searchable by name and email 
+0 online address Your birthday (just month/day) is only shared with your Connections. Manage 
+your Profile 
+» Folders Add 
+Hello Mustafa! 
+Xs Inbox (1) 
+Have something to share? 
+Updates Manage Settings 4 
+
+
+You have no Updates Choose people to see Updates from or see older Updates 
+
+
+Select a city to see the weather 
+
+
+
+
+
+Entertainment Sports World 
+
+
+** Attach Large Files 
+EE] Automatic Organizer | 
+
+
+No deal yet as possibile government shutdown looms (AP) 
+
+
+
+
+
+37 Calendar E 
+
+gl Edit Photos AP - Talks appear to be intensifying on Capitol Hill on reaching a 
+
+Ü Evie deal on long-overdue legislation to finance the government 
+through the end of September — and avoid a government 
+
+«e Flickr shutdown Whether a «hutelewn can he avnicied in three dave! 
+
+& My Cool Fonts + + TE TODAY 45 No eventa. Click the plus aign to add an event 
+
+
+
+
+
+Gor به‎ uš BEE Lo yahoo.com i meh 
+— س‎ - 
+File Edit View Favorites Tools — 
+
+
+jûr Favorites f (Û unread) Yahoo! Mail, 
+
+
+
+
+
+
+
+
+
+
+
+CUSTOMIZE 
+
+
+FONTS, COLORS 4Û 
+& SIGNATURES. 
+
+
+YAHOO! 
+MAIL 
+
+
+Trending Now 
+
+1. Bristol Palin 6. Lollapalooza. 
+
+2 Miley Cyrus 7. Laila Al 
+
+3. Cow that can jump 8 Kurt Cobain 
+
+4. Pringles 9. FBI memo 
+
+5. Top takeover stoc... 10. Kaiser Perma.. 
+e: Chat and text from your Inbox. 
+TT See how 
+
+Get Updates From Others 
+
+
+com Customaed Web Search 
+
+
+— — A 
+
+
+T 
+
+
+
+
+
+Ko pad mel €! Yahoo! Welcome to Yahoo! جد4 مويب‎ 11314M EN. " 
+
+
+Welcome to Yahoo! 
+From. Yahoo <mabot@yshoo como» — qf Add to Contacts 
+
+
+To: mustatasadq^2O vyanco com 
+
+
+YaHoo!, MAIL 
+
+
+Welcome to Yahoo! Mail 
+
+
+s the 
+
+
+
+
+
+My Info 
+
+
+
+
+
+
+
+
+Yahoo! ID and Email Address 
+attach Large Files Here are 3 things you should know to get started. imustafesadio32@vahoo.com 
+BB automatic Organizer » Mv Account 
+S Calendar & Paap gt ton ail your contacts in one Convenient Keep your account up to date 
+
+Edit Photos 
+
+Email Preferences 
+
+G Eite — choc 
+
+Check messages on your phone while Review. change, or opt-out 
+
+e im — || you're on the go Start now of marketing emails from 
+Yahoo! 
+
+& my Drive ed Get unlimited storage and powerful spam protection 
+
+t3 Hy Photos ١ Yahoo! Terms of Service 
+
+Mai T (Seni 
+e The first step is simple - add your friends and family now » Yahoo! Privacy Policy 
+
+
++ CE TODAY 40 Ne events, Cick the plus sign tó 403 an event 
+
+
+
+
+
+
+
+
+
+
+
+—— 
+
+
+
+
+
+
+oe. ^ سبل‎ oM 
+
+
+9. je en tus mg mail yahoo com icis 
+View Favorites Tools Hele 
+
+
+— er ve co /ahce! Aail m ustafasedig32 =: 1 T Dot s Ecc Se 
+“YAHOO! MAL m, mustata v | @ Avaistie < | Sign out 
+
+
+
+
+
+
+
+
+
+
+
+== 
+
+
+
+
+
+
+
+
+
+
+
+
+
+ce mustatassaSáQyanoo com 
+
+
+S Drafts 81 | Sonet asking about the internet course 
+^ Spar Emety Temes New Roman > 12 © B ris ean LI > 
+7X Trash Supt 
+dear Sir Surfing 
+Y Contacts = = 
+0 ععامه‎ | 
+
+
+Thank you for your cooperation and I would Eke you to open the artachements 
+Best Regards Liam Fetch 
+| mustafa sadiq €. Lism Heart 
+Bubbles 
+
+
+c — te 3 — کے‎ 
+
+
+B ity Drive € File (156KB 3251983 O 1 Ee SR Re gas 
+—— حب‎ R 
+E Notepad Gas doci1$6KB) Remove 
+
+
+the plot sign to 403 an event‏ يقلت FE TODAY 45 No events,‏ قرعا 
+
+
+143 AM 
+LR 
+
+
+
+
+
+— — vate ten Inbox 1 message x Welcome to Yahoo! x EMEN عو و عه‎ 
+
+
+Verification 
+To help us fight spam, please enter the character 
+String as itis shown in the box below. 
+
+
+aan c· 
+
+
+Why do I have to do this? 
+
+This step helps Yahoo! prevent spammers from using 
+| Yanoo! Hail. and helps to ensure that your email will be 
+| deliverad 
+
+
+— string certification technology developed in 
+ion with the Captcha Project at Camegie 
+| | e ity 
+
+
+
+
+
+
+
+
+LI foray 46 Nó events, Click the plus sign t5 834 an event 
+i 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+TN 
+Ou Ju e hittp-//us.mg5 —— dc/launc 
+= — ا — ا‎ omm tc EE i 
+
+
+
+
+
+File Edit View Favorites Tools Help 
+
+
+x Favoritas. 
+
+
+
+
+
+
+
+
+(urns osi mend 
+
+
+
+
+
+
+
+
+— MAIL Hi, Mustafa ~ | @ Avaisse v | Siga Out 
+
+
+Watch Fisyback 
+for game newt 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Wed 46, 1131 AM k 
+B Inbox | 
+ذأ‎ Drafts 
+LS Sent 
+^ Spam Emoty 
+Z Trash Emoty THE BEST 
+vw Contacts PLACE 
+f ^ 
+* Welcome to Yahoo! Full ew —* e^ na 
+“Add a Contact, vanoa maboya com O! Acc to Conumass 
+Y Folders ICE ET Mood = 
+YAHOO, MAIL 
+Welcome to Yahoo! Mali 
+Its the est way fo conr with pe 
+and sha E 
+* Anach Large Files Here are 3 things you shouid know to get started. mis 
+EE Automatic Organizer » My Account 
+^1, Calendar B: Organize ali d contacts im one convenient Keep your account up to date 
+~] Edit Photos place 5 
+Email Preferences 
+B Ene - Check messages on your phone while Review, change, or opt-out 
+eo 1 t 
+t DN you re on the go Start now of marketing emails trom 
+My Cool Fonts Yahoo! 
+5 My Drive 2 Get unlimited storage and powerful spam protection 
+ce My Photos > Yahoo! Terms of Service 
+E] Notepad » Mall T 
+١ The first step ts simple — add your friends and family now ١ Yahoo! Privacy Policy 
+* 9 DAY No events. Cick the plus tign t0 add an event 
+O Internet | Protected Mode: Off jy x 510056 v 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Goro 
+
+
+
+
+
+
+
+
+— 
+25 (0 unread) Yahoo! Mall moxafesadia32 - —— 
+
+
+— din ————— 
+
+
+file Edit View Favorites Tools Help 
+
+
+
+
+
+x — — = 
+
+
+| us.mo5.mailysheo.com: de وا‎ 
+
+
+* Favorites € Gun rans) Vahigel Wiad oetatasie — PIU 
+
+
+M a momen ciii po, ros smt A Ep D ouo Ici E e ham ow d. memo opt npa o Ret OE ARA ev ic e بس اک‎ ole i pas وو‎ aes ہی‎ peur مو‎ LE RM وو‎ S — 
+
+
+
+
+
+"YAHOO MAIL Hî, Mustas > | @ Avadabie v | Sin Out 
+
+
+
+
+
+& inbox 
+| Oratts 
+LS Sent 
+^ Spam 
+Trash 
+
+
+Y Contacts 
+
+
+e 
+
+
+T Folders 
+
+
+Sorted: First dame + ah ahmed 
+
+
+Sery  [] mustafasadiqS4Qyahoo com 
+Emot, mustafasacc 4G yshoo com 
+
+
+jasa LC] projects@mocirag com 
+proectsqpmocraq com 
+
+
+Email Addresses 
+
+
+ali-alatiQyanoo.com 
+
+
+m 
+
+
+- Add Emad 
+
+
++ Add Messenger 
+
+
+Phones 
+
+
+rs 
++ 
+
+
+> Anach Large Files Home Phos 
+
+
+HB Automatic Organizer 
+
+
+T) Calendar 
+=] Eat Photos 
+O Ente 
+
+** Flickr 
+
+OP ty Cool Fonts 
+"m My Drive 
+
+t3 Hy Photos 
+Notepad 
+
+
+
+
+
+= Add Phone 
+
+
+Home 
+
+
++ Add Home Address 
+
+
+Warie 
+
+
+Na eventa. Cek the plus aign ها‎ aaa an event 
+
+
+—— — ——— 
+
+
+Categories: Untied 
+
+
+Yahoo! | Games | C. 
+
+
+FEEL THE 
+؛‎ Add Dif FERENCE 
+
+
+click here! 
+
+
+K&N HIGH-FLOW 
+AIR INTAKE 
+SYSTEMS 
+
+
+@ interet | Protected Mode: Of fg v RIO > 
+
+
+
+
+
+
+
+
+
+
+
+— — 
+— — 
+
+
+— — 
+
+
+© وهو احد » (Microsoft office) 45» cl‏ والذي يوفر امكانية انشاء وادارة 
+بريد الكتروني يمكن تصفح محتوياته (صندوق البريد) حتى في حالة عدم الاتصال 
+بالانترنت حيث تحفظ الرسائل الصادرة والواردة والمسودات ومرفقاتها في 
+الحاسية. 
+
+
+يتميز بريد الاوتلوك بأمكانيات التعديل على النصوص ومحتويات الرسائل 
+
+والمستندات الالكترونية بنفس امكانيات معالجة النصوص التي يوفرها برنامج 
+
+ياهو وكوكل. 
+
+د يوفر برنامج اوتلوك خاصية سرية الرسائل حيث يمكن ضبط اعداداته بحيث لا 
+يحفظ الرسائل الا في الحاسبة الشخصية وليس مثل الكوكل والياهو والتي يتم 
+بشكل منتظم الاطلاع على محتوياتها من قبل القائمين على هذه المواقع والاطلاع 
+
+
+e 
+
+
+على محتويات كافة الرسائل فيها 
+
+
+I] 
+
+
+[ ا ل إل إل آل ل( لل( 
+
+
+6 
+
+
+FR Microsoft Office Excel 2007 
+IB Microsoft Office Groove 2007 
+& Micrasoft Office InfoPath 2007 
+
+
+& Microsoft Office Publisher 200 Send and receive e-mail; manage your schedule, contacts, and tasks; and 
+= | record ctivities by using Microsoft Office Outlook: 
+6 Microsoft Office Word 2007 STO REESE TER ERE 
+
+
+|. Micrasoft Office Tools 
+
+
+CE 
+
+
+Outlook 2007 Startup - 
+
+
+| 
+| Outlook 2007 Startup 
+
+
+Welcome to the Outlook 2007 Startup Wizard, which will guide you through the 
+process of configuring Outlook 2007. 
+
+
+
+
+
+
+
+
+a 
+
+
+
+
+
+
+
+
+
+
+
+You can configure Outlook to connect to Internet E-mail, Microsoft Exchange, or 
+other E-mail server. Would you like to configure an E-mail account? 
+
+
+o led 
+C) No 
+
+
+
+
+
+
+
+
+
+| Auto Account Setup > 
+Clicking Next will contact your e-mail server and configure your Internet service provider or Microsoft ~ 
+Exchangé server account settings. á: 
+
+
+
+
+
+
+
+
+
+Password: p | 
+Type the password your Internet service provider has given you. 
+
+
+
+
+
+
+
+
+[ |Manually configure server settings or additional server types 
+
+
+
+
+
+
+
+
+
+
+: 
+
+
+VI 
+
+
+
+
+
+
+
+
+
+
+Connect to your POP, IMAP, or HTTP server to send and receive e-mail messages. 
+١ : Microsoft Exchange 
+Connect to Microsoft Exchange for access to your e-mail, calendar, contacts, faxes and voice mail. 
+| Other 
+
+Connect to a server type shown below. 
+
+
+— — — — — — 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+— —— — — — — —— 
+
+
+
+
+
+[ Fax Mail Transport 
+‘Outlook Mobile Service (Text Messaging) 
+
+
+
+
+
+
+— — —— — — — 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+User Information Test Account Settings 
+Your Name: projects —— After filling out the information on this screen, we 
+| — — — recommend you test your account by dicking the 
+E-mail Address: projects &mociraq.com | button below. (Requires network connection) 
+Server Information 
+| — M Test Account Settings ... 
+Account Type: POP Iv) 
+Incoming mail server: mail.mociraq.com | 1 
+Outgoing mail server (SMTP): mailmocrag.com 
+ker Nane projects | 
+Password: eese] i | 
+Remember password 
+
+
+
+
+
+Require logon using Secure Password Authentication (SPA) 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+M 
+
+
+
+
+
+
+Congratulations! 
+
+
+You have successfully entered all the information required to setup your 
+account. 
+
+
+
+
+
+
+To dose the wizard, dick Finish. 
+
+
+Type a quest e ion for help z 
+
+
+ranged Ry: Date — .  Reweitof top 
+There ace no items to show in this view. 
+
+
+
+
+
+
+
+
+(^6 
+
+
+
+
+
+
+
+
+
+
+
+u ATLAS 
+
+
+dade 
+
+
+IA D. maU T By 
+
+
+
+
+
+بيجب 
+
+
+zone AIPE ENEE رت عجوب جب ور‎ E LIAE DERI ALES 
+
+
+— 
+
+
+
+
+
+
+
+
+: 
+d 
+: 
+: 
+E 
+E 
+: 
+g 
+| 
+i 
+E 
+
+
+Best regards 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+- je: 
+
+
+Ac ERA 
+Type a question for help 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+RSS Feed:‏ £3 د 
+Sent Items‏ زرا 
+LA Seaccn Folders‏ 
+
+d |. Archive Folders 
+
+
+
+
+
+
+
+
+
+
+
+
+Ey c — 
+——— — 
+[Don’t show this dialog box during Send Receive ; 
+
+
+
+
+
+
+
+
+انتهت دورة اساسيات الانتر cai‏ 
+
+
+والبريد الالكتروني 
+
+
+14 
+
+
