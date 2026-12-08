@@ -180,18 +180,3 @@
 28 نِعْمَةُ رَبِّنَا يَسُوعَ الْمَسِيحِ مَعَكُمْ. آمِينَ.
 
 رسالة بولس الرسول الأولى إلى أهل تسالونيكي
-
-ca:Bíblia
-cs:Bible Kralická/I Tessalonicenským
-el:Προς Θεσσαλονικείς Α'
-en:Bible (King James)/1 Thessalonians
-es:Biblia
-fr:Première épître aux Thessaloniciens
-ja:フェサロニカ人に達する前書
-la:Biblia Sacra Vulgata (Stuttgartensia)/ad Thessalonicenses I
-pl:Biblia Gdańska/Pierwszy List do Tesaloniczan
-ro:Biblia/Noul Testament/I Tesaloniceni
-ru:Первое послание к Фессалоникийцам (Солунянам)
-sr:Рим (Вуков превод)
-sv:Bibeln 1917/Första Thessalonikerbrevet
-uk:Біблія (Огієнко)/1-е до солунян

@@ -131,7 +131,7 @@
    "title": "قاموس مصطلحات صعوبات التعلم ومفرادتها",
    "author": "",
    "type": "dictionary",
-   "bytes": 386235,
+   "bytes": 352884,
    "path": "dictionary/قاموس مصطلحات صعوبات التعلم ومفرادتها.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -293,7 +293,7 @@
    "title": "عصر الحروب الصليبية بحوث و مقالات د.محمد مؤنس عوض ، عين للدراسات والبحوث 2006م",
    "author": "",
    "type": "letters",
-   "bytes": 871975,
+   "bytes": 818822,
    "path": "letters/عصر الحروب الصليبية بحوث و مقالات د.محمد مؤنس عوض ، عين للدراسات والبحوث 2006م.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -1031,7 +1031,7 @@
    "title": "رسالة بولس الرسول الأولى إلى أهل تسالونيكي",
    "author": "",
    "type": "letters",
-   "bytes": 21874,
+   "bytes": 21073,
    "path": "letters/رسالة بولس الرسول الأولى إلى أهل تسالونيكي.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -1481,7 +1481,7 @@
    "title": "المنار - المجلد الرابع عشر",
    "author": "",
    "type": "poetry",
-   "bytes": 3396502,
+   "bytes": 3357838,
    "path": "poetry/المنار - المجلد الرابع عشر.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -1562,7 +1562,7 @@
    "title": "مجلة الفنون الشعبية",
    "author": "جروب مجلات قديمة -تلجرام",
    "type": "poetry",
-   "bytes": 3155699,
+   "bytes": 3076590,
    "path": "poetry/مجلة الفنون الشعبية.txt",
    "source_catalog": "https://archive.org/details/168643",
    "title_source": "catalog"
@@ -1805,7 +1805,7 @@
    "title": "مجلة الأزهر الشريف المجلد 75 سنة 1423 هـ",
    "author": "",
    "type": "poetry",
-   "bytes": 2494728,
+   "bytes": 2409239,
    "path": "poetry/مجلة الأزهر الشريف المجلد 75 سنة 1423 هـ.txt",
    "source_catalog": "https://archive.org/details/075_20250912",
    "title_source": "catalog"
@@ -1913,7 +1913,7 @@
    "title": "الجزء الاول الرابع من كتاب روضات الجنات فى احوال العل لسادات",
    "author": "",
    "type": "poetry",
-   "bytes": 2313662,
+   "bytes": 2287094,
    "path": "poetry/الجزء الاول الرابع من كتاب روضات الجنات فى احوال العل لسادات.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -1922,7 +1922,7 @@
    "title": "المجلدة الثالثة من كتاب مستدرك الوسائل ومستنبط المسائل",
    "author": "",
    "type": "poetry",
-   "bytes": 2274341,
+   "bytes": 2254312,
    "path": "poetry/المجلدة الثالثة من كتاب مستدرك الوسائل ومستنبط المسائل.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -1931,7 +1931,7 @@
    "title": "al Kitāb al Muqaddas ay, kutub al ʻahd al qadīm wa al ʻahd al jadīd - alkitbalmuqa",
    "author": "",
    "type": "poetry",
-   "bytes": 2263629,
+   "bytes": 1956688,
    "path": "poetry/al Kitāb al Muqaddas ay, kutub al ʻahd al qadīm wa al ʻahd al jadīd - alkitbalmuqa.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -2633,7 +2633,7 @@
    "title": "Itḥāf aʻlām al nās bi jamāl akhbār ḥāḍirat Miknās",
    "author": "",
    "type": "poetry",
-   "bytes": 1130978,
+   "bytes": 1093068,
    "path": "poetry/Itḥāf aʻlām al nās bi jamāl akhbār ḥāḍirat Miknās.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -2750,7 +2750,7 @@
    "title": "هذا كتاب صحاح اللغة",
    "author": "",
    "type": "poetry",
-   "bytes": 1047483,
+   "bytes": 1016486,
    "path": "poetry/هذا كتاب صحاح اللغة.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -2822,7 +2822,7 @@
    "title": "Sharḥ al Ziyārah al jāmiʻah al kabīrah",
    "author": "",
    "type": "poetry",
-   "bytes": 1002055,
+   "bytes": 974873,
    "path": "poetry/Sharḥ al Ziyārah al jāmiʻah al kabīrah.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -3002,7 +3002,7 @@
    "title": "[Sharḥ al Asbāb wa al ʻalāmāt] - McGillLibrar",
    "author": "",
    "type": "poetry",
-   "bytes": 886879,
+   "bytes": 802566,
    "path": "poetry/[Sharḥ al Asbāb wa al ʻalāmāt] - McGillLibrar.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -3038,7 +3038,7 @@
    "title": "هذا كتاب صحاح اللغة",
    "author": "",
    "type": "poetry",
-   "bytes": 866046,
+   "bytes": 837519,
    "path": "poetry/هذا كتاب صحاح اللغة (2).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -3101,7 +3101,7 @@
    "title": "Tafsīr al-jalālayn",
    "author": "Maḥallī, Jalāl al-Dīn Muḥammad ibn Aḥmad, 1389-1459",
    "type": "poetry",
-   "bytes": 851064,
+   "bytes": 760883,
    "path": "poetry/Tafsīr al-jalālayn.txt",
    "source_catalog": "https://archive.org/details/McGillLibrary-rbsc_isl_tafsir_BP1304M2951860-18817",
    "title_source": "catalog"
@@ -3155,7 +3155,7 @@
    "title": "Sharḥu'l asbāb wa'l 'alāmāt",
    "author": "",
    "type": "poetry",
-   "bytes": 834565,
+   "bytes": 788297,
    "path": "poetry/Sharḥu'l asbāb wa'l 'alāmāt.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -3173,7 +3173,7 @@
    "title": "Tafsīr al jalālayn",
    "author": "",
    "type": "poetry",
-   "bytes": 829926,
+   "bytes": 766847,
    "path": "poetry/Tafsīr al jalālayn.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -3182,7 +3182,7 @@
    "title": "كتاب الجلالين مع كمالين",
    "author": "",
    "type": "poetry",
-   "bytes": 823095,
+   "bytes": 725415,
    "path": "poetry/كتاب الجلالين مع كمالين.txt",
    "source_catalog": "https://archive.org/details/0270Pdf",
    "title_source": "catalog"
@@ -3254,7 +3254,7 @@
    "title": "فرائد اللغة",
    "author": "",
    "type": "poetry",
-   "bytes": 791402,
+   "bytes": 778113,
    "path": "poetry/فرائد اللغة.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -3263,7 +3263,7 @@
    "title": "فرائد اللغة",
    "author": "",
    "type": "poetry",
-   "bytes": 788396,
+   "bytes": 776692,
    "path": "poetry/فرائد اللغة (2).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -3308,7 +3308,7 @@
    "title": "فوائد اللغة فى الفروق",
    "author": "",
    "type": "poetry",
-   "bytes": 775935,
+   "bytes": 763563,
    "path": "poetry/فوائد اللغة فى الفروق.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -3353,7 +3353,7 @@
    "title": "رياض المسائل فى تحقيق الاحكام",
    "author": "",
    "type": "poetry",
-   "bytes": 757262,
+   "bytes": 737070,
    "path": "poetry/رياض المسائل فى تحقيق الاحكام.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -3398,7 +3398,7 @@
    "title": "الهداية فى شرح البداية ؛ مع مذيلة الدراية لمقدمة الهداية",
    "author": "",
    "type": "poetry",
-   "bytes": 744754,
+   "bytes": 674970,
    "path": "poetry/الهداية فى شرح البداية ؛ مع مذيلة الدراية لمقدمة الهداية.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -3569,7 +3569,7 @@
    "title": "al Miṣbāḥ fī sharḥ al Miftāḥ",
    "author": "",
    "type": "poetry",
-   "bytes": 696290,
+   "bytes": 670655,
    "path": "poetry/al Miṣbāḥ fī sharḥ al Miftāḥ.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -3587,7 +3587,7 @@
    "title": "الهداية شرح البداية",
    "author": "",
    "type": "poetry",
-   "bytes": 691954,
+   "bytes": 626165,
    "path": "poetry/الهداية شرح البداية.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -3695,7 +3695,7 @@
    "title": "مختصر كتاب الغوامض والمبهمات في الأسماء الواقعة في الأحاديث لابن بشكوال ن1 - سبط إبن العجمي",
    "author": "أبو الوفا إبراهيم بن محمد ، برهان الدين الحلبي سبط إبن العجمي 753هـ - 841هـ",
    "type": "poetry",
-   "bytes": 663422,
+   "bytes": 601659,
    "path": "poetry/مختصر كتاب الغوامض والمبهمات في الأسماء الواقعة في الأحاديث لابن بشكوال ن1 - سبط إبن العجمي.txt",
    "source_catalog": "https://archive.org/details/1_20191023_20191023_1738",
    "title_source": "catalog"
@@ -3875,7 +3875,7 @@
    "title": "سياحة المسيحي القسم الاول",
    "author": "Anonymous",
    "type": "poetry",
-   "bytes": 603257,
+   "bytes": 576161,
    "path": "poetry/سياحة المسيحي القسم الاول.txt",
    "source_catalog": "https://archive.org/details/unset0000anon_s8o7",
    "title_source": "catalog"
@@ -3992,7 +3992,7 @@
    "title": "Texte zur arabischen Lexikographie - textezurarab",
    "author": "",
    "type": "poetry",
-   "bytes": 566070,
+   "bytes": 428186,
    "path": "poetry/Texte zur arabischen Lexikographie - textezurarab.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -4073,7 +4073,7 @@
    "title": "هذا هو المجلد من مجلدات الاربع، المسمى، بفتح القري اللبيب",
    "author": "",
    "type": "poetry",
-   "bytes": 547224,
+   "bytes": 533082,
    "path": "poetry/هذا هو المجلد من مجلدات الاربع، المسمى، بفتح القري اللبيب.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -4091,7 +4091,7 @@
    "title": "هذا هو المجلد من مجلدات الاربع، المسمى، بفتح القري اللبيب",
    "author": "",
    "type": "poetry",
-   "bytes": 546272,
+   "bytes": 539515,
    "path": "poetry/هذا هو المجلد من مجلدات الاربع، المسمى، بفتح القري اللبيب (2).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -4307,7 +4307,7 @@
    "title": "كتاب سيبويه الجزء 05 03540 أبي بشر عمرو سيبويه",
    "author": "",
    "type": "poetry",
-   "bytes": 523102,
+   "bytes": 477465,
    "path": "poetry/كتاب سيبويه الجزء 05 03540 أبي بشر عمرو سيبويه.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -4424,7 +4424,7 @@
    "title": "Texte zur arabischen Lexikographie لكنز اللغوي في قديمة",
    "author": "",
    "type": "poetry",
-   "bytes": 506394,
+   "bytes": 370265,
    "path": "poetry/Texte zur arabischen Lexikographie لكنز اللغوي في قديمة.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -4469,7 +4469,7 @@
    "title": "الحواشى الزاهدية المتعلقة بالقطبية",
    "author": "",
    "type": "poetry",
-   "bytes": 498231,
+   "bytes": 473637,
    "path": "poetry/الحواشى الزاهدية المتعلقة بالقطبية.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -4478,7 +4478,7 @@
    "title": "شرايع الاحكام المشتمل علي فقه سيد الانام 1559",
    "author": "",
    "type": "poetry",
-   "bytes": 495731,
+   "bytes": 419953,
    "path": "poetry/شرايع الاحكام المشتمل علي فقه سيد الانام 1559.txt",
    "source_catalog": "https://archive.org/details/0807pdf1559",
    "title_source": "catalog"
@@ -4532,7 +4532,7 @@
    "title": "حاشية الخيالي على شرح العقائد النسفية للتفتازاني محشى",
    "author": "",
    "type": "poetry",
-   "bytes": 485195,
+   "bytes": 454574,
    "path": "poetry/حاشية الخيالي على شرح العقائد النسفية للتفتازاني محشى.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -4577,7 +4577,7 @@
    "title": "Tarikhul Muktasir Fi Ahwalule Bashar Taszumaa Part-iii",
    "author": "Abul ,fazal",
    "type": "poetry",
-   "bytes": 480285,
+   "bytes": 463097,
    "path": "poetry/Tarikhul Muktasir Fi Ahwalule Bashar Taszumaa Part-iii.txt",
    "source_catalog": "https://archive.org/details/in.ernet.dli.2015.297449",
    "title_source": "catalog"
@@ -4730,7 +4730,7 @@
    "title": "تذکرة الابرار و الاشرار Taḏkirat al Abrār wa al Ašrār - MSPERS77",
    "author": "",
    "type": "poetry",
-   "bytes": 445457,
+   "bytes": 416981,
    "path": "poetry/تذکرة الابرار و الاشرار Taḏkirat al Abrār wa al Ašrār - MSPERS77.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -4802,7 +4802,7 @@
    "title": "Kitāb Uṣū̄l al handasah wa al ḥisāb [manuscript] - ldpd15265560",
    "author": "",
    "type": "poetry",
-   "bytes": 429244,
+   "bytes": 409980,
    "path": "poetry/Kitāb Uṣū̄l al handasah wa al ḥisāb [manuscript] - ldpd15265560.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -4820,7 +4820,7 @@
    "title": "مطالب السئول فى مناقب ال الرسول",
    "author": "\"أبو سالم النصيبي، محمد بن طلحة\"",
    "type": "poetry",
-   "bytes": 428944,
+   "bytes": 417832,
    "path": "poetry/مطالب السئول فى مناقب ال الرسول.txt",
    "source_catalog": "https://archive.org/details/AAlexandrina-108330",
    "title_source": "catalog"
@@ -4856,7 +4856,7 @@
    "title": "Kitāb al-muwashshāʼ: taʼlīf Abī al-Ṭayyib Muḥammad ibn Isḥāq ibn Yaḥyá al",
    "author": "Muḥammad ibn Isḥāk , Muḥammad ibn Isḥāq ibn Yaḥyá Washshāʼ , called al-Washshā Muḥammad ibn Isḥāk , Rudolf-Ernst Brünnow",
    "type": "poetry",
-   "bytes": 428457,
+   "bytes": 385799,
    "path": "poetry/Kitāb al-muwashshāʼ taʼlīf Abī al-Ṭayyib Muḥammad ibn Isḥāq ibn Yaḥyá al.txt",
    "source_catalog": "https://archive.org/details/kitbalmuwashsht00brgoog",
    "title_source": "catalog"
@@ -4874,7 +4874,7 @@
    "title": "مخطوط الوافى للنسفى وهو أصل الوقاية منسقا",
    "author": "إبراهيم",
    "type": "poetry",
-   "bytes": 426602,
+   "bytes": 392755,
    "path": "poetry/مخطوط الوافى للنسفى وهو أصل الوقاية منسقا (2).txt",
    "source_catalog": "https://archive.org/details/drishinnawy_gmail_201404",
    "title_source": "catalog"
@@ -4892,7 +4892,7 @@
    "title": "فصول الحواشى لاصول الشاشى",
    "author": "",
    "type": "poetry",
-   "bytes": 424528,
+   "bytes": 383054,
    "path": "poetry/فصول الحواشى لاصول الشاشى.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -5342,7 +5342,7 @@
    "title": "سلسلة روايات جن بني النعمان",
    "author": "بدر رمضان",
    "type": "poetry",
-   "bytes": 353820,
+   "bytes": 340076,
    "path": "poetry/سلسلة روايات جن بني النعمان.txt",
    "source_catalog": "https://archive.org/details/05_20240726_202407",
    "title_source": "catalog"
@@ -5360,7 +5360,7 @@
    "title": "كتاب كفاية المتحفظ فى اللغة لابن الاجدابى",
    "author": "",
    "type": "poetry",
-   "bytes": 353258,
+   "bytes": 337447,
    "path": "poetry/كتاب كفاية المتحفظ فى اللغة لابن الاجدابى.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -5378,7 +5378,7 @@
    "title": "تفسير",
    "author": "",
    "type": "poetry",
-   "bytes": 352159,
+   "bytes": 340183,
    "path": "poetry/تفسير.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -5387,7 +5387,7 @@
    "title": "هذا كتاب فتح الخبير اللطيف بشرح متن الترصيف",
    "author": "",
    "type": "poetry",
-   "bytes": 352109,
+   "bytes": 349646,
    "path": "poetry/هذا كتاب فتح الخبير اللطيف بشرح متن الترصيف.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -5396,7 +5396,7 @@
    "title": "تعليقات الجلالين الفيض السهارنفوري طبع باهتمام حافظ محمد عبد الرزاق 1051",
    "author": "",
    "type": "poetry",
-   "bytes": 349678,
+   "bytes": 334396,
    "path": "poetry/تعليقات الجلالين الفيض السهارنفوري طبع باهتمام حافظ محمد عبد الرزاق 1051.txt",
    "source_catalog": "https://archive.org/details/0538pdf1051",
    "title_source": "catalog"
@@ -5738,7 +5738,7 @@
    "title": "Uṣūl al handasah wa al ḥisāb. Fī bayān al murabbaʻāt - ldpd13892533",
    "author": "",
    "type": "poetry",
-   "bytes": 311440,
+   "bytes": 282039,
    "path": "poetry/Uṣūl al handasah wa al ḥisāb. Fī bayān al murabbaʻāt - ldpd13892533.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -5783,7 +5783,7 @@
    "title": "[الهداية شرح البداية",
    "author": "",
    "type": "poetry",
-   "bytes": 307359,
+   "bytes": 273935,
    "path": "poetry/[الهداية شرح البداية.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -5828,7 +5828,7 @@
    "title": "Kalilah u Dimnah. [The fables of Bdpa';",
    "author": "Bdp'؛ Nasr Ullh ibn Muhammad, Ab'l-Ma'l",
    "type": "poetry",
-   "bytes": 305042,
+   "bytes": 287738,
    "path": "poetry/Kalilah u Dimnah. [The fables of Bdpa';.txt",
    "source_catalog": "https://archive.org/details/kalilahudimnahth00bdpn",
    "title_source": "catalog"
@@ -5990,7 +5990,7 @@
    "title": "الجلدين الاولين الاخيرين من الهداية",
    "author": "",
    "type": "poetry",
-   "bytes": 292136,
+   "bytes": 256468,
    "path": "poetry/الجلدين الاولين الاخيرين من الهداية (2).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -6125,7 +6125,7 @@
    "title": "حليم الصالح العلويون والدولة السورية 1 1918 1946",
    "author": "أبوعبدو البغل",
    "type": "poetry",
-   "bytes": 278153,
+   "bytes": 271076,
    "path": "poetry/حليم الصالح العلويون والدولة السورية 1 1918 1946.txt",
    "source_catalog": "https://archive.org/details/1-1918-1946",
    "title_source": "catalog"
@@ -6260,7 +6260,7 @@
    "title": "[قران مجيد]",
    "author": "",
    "type": "poetry",
-   "bytes": 264870,
+   "bytes": 245830,
    "path": "poetry/[قران مجيد].txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -6593,7 +6593,7 @@
    "title": "جدول باسماء موظفى الادارة وضباط البوليس 1913",
    "author": "",
    "type": "poetry",
-   "bytes": 236807,
+   "bytes": 216879,
    "path": "poetry/جدول باسماء موظفى الادارة وضباط البوليس 1913.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -6890,7 +6890,7 @@
    "title": "al Fawā'id al Fanārīyah",
    "author": "",
    "type": "poetry",
-   "bytes": 210700,
+   "bytes": 195333,
    "path": "poetry/al Fawā'id al Fanārīyah.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -7106,7 +7106,7 @@
    "title": "Taḥrīr al qawāʻid al manṭiqīyah fī sharḥ al Risālah al Shamsīyah",
    "author": "",
    "type": "poetry",
-   "bytes": 199288,
+   "bytes": 177402,
    "path": "poetry/Taḥrīr al qawāʻid al manṭiqīyah fī sharḥ al Risālah al Shamsīyah.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -7376,7 +7376,7 @@
    "title": "حجة الوداع ن1 - إبن حزم",
    "author": "أبو محمد علي بن أحمد إبن حزم القرطبي 384هـ - 456هـ",
    "type": "poetry",
-   "bytes": 185826,
+   "bytes": 175126,
    "path": "poetry/حجة الوداع ن1 - إبن حزم.txt",
    "source_catalog": "https://archive.org/details/1_20190916_20190916_0928",
    "title_source": "catalog"
@@ -7421,7 +7421,7 @@
    "title": "كتاب الغسول من أسماء الرسول",
    "author": "\"أطفيش ، محمد بن يوسف\"",
    "type": "poetry",
-   "bytes": 184446,
+   "bytes": 172946,
    "path": "poetry/كتاب الغسول من أسماء الرسول.txt",
    "source_catalog": "https://archive.org/details/AAlexandrina-144478",
    "title_source": "catalog"
@@ -7466,7 +7466,7 @@
    "title": "نخبة المقال فى علم الرجال",
    "author": "",
    "type": "poetry",
-   "bytes": 182290,
+   "bytes": 161182,
    "path": "poetry/نخبة المقال فى علم الرجال.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -7493,7 +7493,7 @@
    "title": "كتاب الطريف للأديب الظريف للغضريف = قديمة جدًا",
    "author": "",
    "type": "poetry",
-   "bytes": 181403,
+   "bytes": 173030,
    "path": "poetry/كتاب الطريف للأديب الظريف للغضريف = قديمة جدًا.txt",
    "source_catalog": "https://archive.org/details/0624pdf_202002",
    "title_source": "catalog"
@@ -7511,7 +7511,7 @@
    "title": "كتاب الغسول من أسماء الرسول",
    "author": "",
    "type": "poetry",
-   "bytes": 180253,
+   "bytes": 175285,
    "path": "poetry/كتاب الغسول من أسماء الرسول (2).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -7610,7 +7610,7 @@
    "title": "الأمالي المحبية بالمدرسة المؤيدية ن1 - إبن الشحنة الصغير",
    "author": "أبو الفضل محمد بن محمد ، إبن الشحنة الصغير 804هـ - 890هـ",
    "type": "poetry",
-   "bytes": 173660,
+   "bytes": 167939,
    "path": "poetry/الأمالي المحبية بالمدرسة المؤيدية ن1 - إبن الشحنة الصغير.txt",
    "source_catalog": "https://archive.org/details/1_20191006_20191006_1450",
    "title_source": "catalog"
@@ -7844,7 +7844,7 @@
    "title": "Tahdhīb Makhrūṭāt Abulūniyūs - ldpd15147171",
    "author": "",
    "type": "poetry",
-   "bytes": 160747,
+   "bytes": 149293,
    "path": "poetry/Tahdhīb Makhrūṭāt Abulūniyūs - ldpd15147171.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -7853,7 +7853,7 @@
    "title": "Documents of the Egyptian Consulate in Jerusalem 1928",
    "author": "Israel State Archives",
    "type": "poetry",
-   "bytes": 160663,
+   "bytes": 149245,
    "path": "poetry/Documents of the Egyptian Consulate in Jerusalem 1928.txt",
    "source_catalog": "https://archive.org/details/egyptian-consulate-in-jerusalem-1928-1946",
    "title_source": "catalog"
@@ -8159,7 +8159,7 @@
    "title": "قطبى",
    "author": "",
    "type": "poetry",
-   "bytes": 150691,
+   "bytes": 136331,
    "path": "poetry/قطبى (2).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -8303,7 +8303,7 @@
    "title": "الأمالي في تخريج أحاديث كتاب المختصر لابن الحاجب وهو موافقة الخبر الخبر في تخريج أحاديث المختصر (ناقص) ن1 - إبن حجر العسقلاني",
    "author": "أبو الفضل أحمد بن علي إبن حجر العسقلاني 773هـ - 852هـ",
    "type": "poetry",
-   "bytes": 144286,
+   "bytes": 124901,
    "path": "poetry/الأمالي في تخريج أحاديث كتاب المختصر لابن الحاجب وهو موافقة الخبر الخبر في تخريج أحاديث المختصر (ناقص) ن1 - إبن حجر العس.txt",
    "source_catalog": "https://archive.org/details/1_20190917_20190917_2055",
    "title_source": "catalog"
@@ -8420,7 +8420,7 @@
    "title": "al Fuṣūl fī al Uṣūl",
    "author": "",
    "type": "poetry",
-   "bytes": 138648,
+   "bytes": 122816,
    "path": "poetry/al Fuṣūl fī al Uṣūl.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -8429,7 +8429,7 @@
    "title": "al Sahm al muṣīb fī kabid al Khaṭīb - ldpd14734880",
    "author": "",
    "type": "poetry",
-   "bytes": 138622,
+   "bytes": 124609,
    "path": "poetry/al Sahm al muṣīb fī kabid al Khaṭīb - ldpd14734880.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -8564,7 +8564,7 @@
    "title": "الشريفية",
    "author": "",
    "type": "poetry",
-   "bytes": 133745,
+   "bytes": 119273,
    "path": "poetry/الشريفية (3).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -8663,7 +8663,7 @@
    "title": "[Sharḥ Tạsri̳f al 'Izzī ]",
    "author": "",
    "type": "poetry",
-   "bytes": 132451,
+   "bytes": 119789,
    "path": "poetry/[Sharḥ Tạsri̳f al 'Izzī ].txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -9050,7 +9050,7 @@
    "title": "Al Amalul Mustahibba Lil Amakin Al Mutabar Raka",
    "author": "Mohammad Kazim",
    "type": "poetry",
-   "bytes": 114596,
+   "bytes": 105899,
    "path": "poetry/Al Amalul Mustahibba Lil Amakin Al Mutabar Raka.txt",
    "source_catalog": "https://archive.org/details/in.ernet.dli.2015.431321",
    "title_source": "catalog"
@@ -9176,7 +9176,7 @@
    "title": "الشرح، المسمى، بضوء المصباح",
    "author": "",
    "type": "poetry",
-   "bytes": 110898,
+   "bytes": 93993,
    "path": "poetry/الشرح، المسمى، بضوء المصباح (3).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -9509,7 +9509,7 @@
    "title": "Haza Risalat Baqariat Fi Baz Al Manasid",
    "author": "Muhammed Khayabani",
    "type": "poetry",
-   "bytes": 102472,
+   "bytes": 93173,
    "path": "poetry/Haza Risalat Baqariat Fi Baz Al Manasid.txt",
    "source_catalog": "https://archive.org/details/in.ernet.dli.2015.352081",
    "title_source": "catalog"
@@ -9671,7 +9671,7 @@
    "title": "Kāfīyah. [كافية] - kcajsrarms15",
    "author": "",
    "type": "poetry",
-   "bytes": 99428,
+   "bytes": 88889,
    "path": "poetry/Kāfīyah. [كافية] - kcajsrarms15.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -9680,7 +9680,7 @@
    "title": "الفوائد الضيائيه بشرح الكافيه .الفوائد الوافيه بحل مشكلات الكافيه 589",
    "author": "",
    "type": "poetry",
-   "bytes": 99372,
+   "bytes": 88590,
    "path": "poetry/الفوائد الضيائيه بشرح الكافيه .الفوائد الوافيه بحل مشكلات الكافيه 589.txt",
    "source_catalog": "https://archive.org/details/0299.pdf589",
    "title_source": "catalog"
@@ -9689,7 +9689,7 @@
    "title": "كتاب حرز الأماني ووجه التهاني",
    "author": "",
    "type": "poetry",
-   "bytes": 99285,
+   "bytes": 88032,
    "path": "poetry/كتاب حرز الأماني ووجه التهاني.txt",
    "source_catalog": "https://archive.org/details/0651Pdf",
    "title_source": "catalog"
@@ -9779,7 +9779,7 @@
    "title": "دقائق الاخبار مترجمة اردو",
    "author": "",
    "type": "poetry",
-   "bytes": 97001,
+   "bytes": 89147,
    "path": "poetry/دقائق الاخبار مترجمة اردو.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -9788,7 +9788,7 @@
    "title": "[Kitāb i aqdas] - ldpd15311697",
    "author": "",
    "type": "poetry",
-   "bytes": 96998,
+   "bytes": 87095,
    "path": "poetry/[Kitāb i aqdas] - ldpd15311697.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -9833,7 +9833,7 @@
    "title": "القاهرة الجمعة 20 12 2019 892",
    "author": "",
    "type": "poetry",
-   "bytes": 95495,
+   "bytes": 83197,
    "path": "poetry/القاهرة الجمعة 20 12 2019 892.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -9896,7 +9896,7 @@
    "title": "وسيط الاسكندرية الجمعة 14 2 2020",
    "author": "",
    "type": "poetry",
-   "bytes": 93031,
+   "bytes": 79324,
    "path": "poetry/وسيط الاسكندرية الجمعة 14 2 2020.txt",
    "source_catalog": "https://archive.org/details/1422020",
    "title_source": "catalog"
@@ -9905,7 +9905,7 @@
    "title": "الوسيط الإسكندرية الإثنين 10 2 2020",
    "author": "",
    "type": "poetry",
-   "bytes": 92950,
+   "bytes": 79409,
    "path": "poetry/الوسيط الإسكندرية الإثنين 10 2 2020.txt",
    "source_catalog": "https://archive.org/details/1022020",
    "title_source": "catalog"
@@ -10004,7 +10004,7 @@
    "title": "سبيكة الذهب ومعيار الادب",
    "author": "",
    "type": "poetry",
-   "bytes": 88803,
+   "bytes": 86195,
    "path": "poetry/سبيكة الذهب ومعيار الادب.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -10094,7 +10094,7 @@
    "title": "Kitāb fī sharḥ al Mulakhkhaṣ - ldpd14294925",
    "author": "",
    "type": "poetry",
-   "bytes": 85495,
+   "bytes": 81464,
    "path": "poetry/Kitāb fī sharḥ al Mulakhkhaṣ - ldpd14294925.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -10589,7 +10589,7 @@
    "title": "Kitāb al ukar - ldpd14230900",
    "author": "",
    "type": "poetry",
-   "bytes": 72466,
+   "bytes": 68882,
    "path": "poetry/Kitāb al ukar - ldpd14230900.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -10607,7 +10607,7 @@
    "title": "الوسيط الإسكندرية الإثنين 16 3 2020",
    "author": "",
    "type": "poetry",
-   "bytes": 72160,
+   "bytes": 60479,
    "path": "poetry/الوسيط الإسكندرية الإثنين 16 3 2020.txt",
    "source_catalog": "https://archive.org/details/1632020_202003",
    "title_source": "catalog"
@@ -10688,7 +10688,7 @@
    "title": "الفرائض السراجية 573",
    "author": "",
    "type": "poetry",
-   "bytes": 71081,
+   "bytes": 60434,
    "path": "poetry/الفرائض السراجية 573.txt",
    "source_catalog": "https://archive.org/details/0291pdf573",
    "title_source": "catalog"
@@ -10823,7 +10823,7 @@
    "title": "وسيط الاسكندرية الاثنين 17 2 2020",
    "author": "",
    "type": "poetry",
-   "bytes": 69218,
+   "bytes": 60268,
    "path": "poetry/وسيط الاسكندرية الاثنين 17 2 2020.txt",
    "source_catalog": "https://archive.org/details/1722020",
    "title_source": "catalog"
@@ -10868,7 +10868,7 @@
    "title": "Nizamu Almntiq",
    "author": "Als~yd Aibni S’ihab",
    "type": "poetry",
-   "bytes": 68737,
+   "bytes": 59547,
    "path": "poetry/Nizamu Almntiq.txt",
    "source_catalog": "https://archive.org/details/in.ernet.dli.2015.362150",
    "title_source": "catalog"
@@ -11039,7 +11039,7 @@
    "title": "سبيكة الذهب ومعيار الادب",
    "author": "",
    "type": "poetry",
-   "bytes": 66592,
+   "bytes": 63727,
    "path": "poetry/سبيكة الذهب ومعيار الادب (2).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -11093,7 +11093,7 @@
    "title": "Kitāb al ukar [manuscript] - ldpd13604015",
    "author": "",
    "type": "poetry",
-   "bytes": 65951,
+   "bytes": 62894,
    "path": "poetry/Kitāb al ukar [manuscript] - ldpd13604015.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -11507,7 +11507,7 @@
    "title": "[Kitāb fī masāʼil fiqhīyah]",
    "author": "",
    "type": "poetry",
-   "bytes": 60132,
+   "bytes": 52046,
    "path": "poetry/[Kitāb fī masāʼil fiqhīyah].txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -11525,7 +11525,7 @@
    "title": "Rislat al-amthl al-Baghddyah allat tajr bayna al-mmah",
    "author": "",
    "type": "poetry",
-   "bytes": 59657,
+   "bytes": 56556,
    "path": "poetry/Rislat al-amthl al-Baghddyah allat tajr bayna al-mmah.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -11534,7 +11534,7 @@
    "title": "Rislat al-amthl al-Baghddyah allat tajr bayna al-mmah",
    "author": "",
    "type": "poetry",
-   "bytes": 59612,
+   "bytes": 56511,
    "path": "poetry/Rislat al-amthl al-Baghddyah allat tajr bayna al-mmah (2).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -11552,7 +11552,7 @@
    "title": "الإعجاز بحوث دراسة البيولوجيا الجزيئية للحجامة في مرض الالتهاب الكبدي الفيروسي سي Z كتاب",
    "author": "",
    "type": "poetry",
-   "bytes": 59417,
+   "bytes": 49840,
    "path": "poetry/الإعجاز بحوث دراسة البيولوجيا الجزيئية للحجامة في مرض الالتهاب الكبدي الفيروسي سي Z كتاب.txt",
    "source_catalog": "https://archive.org/details/0307ZPdf",
    "title_source": "catalog"
@@ -11876,7 +11876,7 @@
    "title": "العدل الشاهد فى التحقيق المشاهد",
    "author": "",
    "type": "poetry",
-   "bytes": 54634,
+   "bytes": 50720,
    "path": "poetry/العدل الشاهد فى التحقيق المشاهد.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -11912,7 +11912,7 @@
    "title": "Umm Al Qura 1929 04 26 Iss 227 - simummalqura",
    "author": "",
    "type": "poetry",
-   "bytes": 54365,
+   "bytes": 51003,
    "path": "poetry/Umm Al Qura 1929 04 26 Iss 227 - simummalqura.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -11930,7 +11930,7 @@
    "title": "Umm Al-Qura 1929-03-15: Iss 221",
    "author": "",
    "type": "poetry",
-   "bytes": 54222,
+   "bytes": 46924,
    "path": "poetry/Umm Al-Qura 1929-03-15 Iss 221.txt",
    "source_catalog": "https://archive.org/details/sim_umm-al-qura_1929-03-15_221",
    "title_source": "catalog"
@@ -12011,7 +12011,7 @@
    "title": "Umm Al Qura 1929 03 15 Iss 221 - simummalqura",
    "author": "",
    "type": "poetry",
-   "bytes": 53529,
+   "bytes": 48195,
    "path": "poetry/Umm Al Qura 1929 03 15 Iss 221 - simummalqura.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -12038,7 +12038,7 @@
    "title": "خليج البحار .ملتقي الابحر مخطوط 1292",
    "author": "",
    "type": "poetry",
-   "bytes": 53347,
+   "bytes": 46153,
    "path": "poetry/خليج البحار .ملتقي الابحر مخطوط 1292.txt",
    "source_catalog": "https://archive.org/details/0664.pdf1292",
    "title_source": "catalog"
@@ -12218,7 +12218,7 @@
    "title": "Jamreen-us-bayan",
    "author": "Begum, Abeda Sultan",
    "type": "poetry",
-   "bytes": 50883,
+   "bytes": 42861,
    "path": "poetry/Jamreen-us-bayan.txt",
    "source_catalog": "https://archive.org/details/in.ernet.dli.2015.297078",
    "title_source": "catalog"
@@ -12641,7 +12641,7 @@
    "title": "هذه دلائل الخيرات وشموس الانوار فى ذكر الصلاة عل ه وسلم",
    "author": "",
    "type": "poetry",
-   "bytes": 46116,
+   "bytes": 43687,
    "path": "poetry/هذه دلائل الخيرات وشموس الانوار فى ذكر الصلاة عل ه وسلم.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -13289,7 +13289,7 @@
    "title": "Umm Al-Qura 1929-06-28: Iss 236",
    "author": "",
    "type": "poetry",
-   "bytes": 43500,
+   "bytes": 37156,
    "path": "poetry/Umm Al-Qura 1929-06-28 Iss 236.txt",
    "source_catalog": "https://archive.org/details/sim_umm-al-qura_1929-06-28_236",
    "title_source": "catalog"
@@ -13316,7 +13316,7 @@
    "title": "Umm Al Qura 1926 1928 Iss 105 - simummalqura",
    "author": "",
    "type": "poetry",
-   "bytes": 43431,
+   "bytes": 40284,
    "path": "poetry/Umm Al Qura 1926 1928 Iss 105 - simummalqura.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -13568,7 +13568,7 @@
    "title": "Umm Al Qura 1929 06 28 Iss 236 - simummalqura",
    "author": "",
    "type": "poetry",
-   "bytes": 42740,
+   "bytes": 40002,
    "path": "poetry/Umm Al Qura 1929 06 28 Iss 236 - simummalqura.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -15125,7 +15125,7 @@
    "title": "Umm Al Qura 1929 03 22 Iss 222 - simummalqura",
    "author": "",
    "type": "poetry",
-   "bytes": 39483,
+   "bytes": 35502,
    "path": "poetry/Umm Al Qura 1929 03 22 Iss 222 - simummalqura.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -15827,7 +15827,7 @@
    "title": "Al Giblah 1923 1924 Iss 766 - simalgiblah1",
    "author": "",
    "type": "poetry",
-   "bytes": 38052,
+   "bytes": 33032,
    "path": "poetry/Al Giblah 1923 1924 Iss 766 - simalgiblah1.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -16439,7 +16439,7 @@
    "title": "Anees Al Momineem",
    "author": "Muhammad Bin Abdul Wahab",
    "type": "poetry",
-   "bytes": 36227,
+   "bytes": 30704,
    "path": "poetry/Anees Al Momineem.txt",
    "source_catalog": "https://archive.org/details/in.ernet.dli.2015.361352",
    "title_source": "catalog"
@@ -16565,7 +16565,7 @@
    "title": "Umm Al-Qura 1929-06-21: Iss 235",
    "author": "",
    "type": "poetry",
-   "bytes": 35867,
+   "bytes": 30956,
    "path": "poetry/Umm Al-Qura 1929-06-21 Iss 235.txt",
    "source_catalog": "https://archive.org/details/sim_umm-al-qura_1929-06-21_235",
    "title_source": "catalog"
@@ -16889,7 +16889,7 @@
    "title": "Umm Al-Qura 1929-03-29: Iss 223",
    "author": "",
    "type": "poetry",
-   "bytes": 34109,
+   "bytes": 30110,
    "path": "poetry/Umm Al-Qura 1929-03-29 Iss 223.txt",
    "source_catalog": "https://archive.org/details/sim_umm-al-qura_1929-03-29_223",
    "title_source": "catalog"
@@ -17024,7 +17024,7 @@
    "title": "Umm Al Qura 1929 03 29 Iss 223 - simummalqura",
    "author": "",
    "type": "poetry",
-   "bytes": 33669,
+   "bytes": 31965,
    "path": "poetry/Umm Al Qura 1929 03 29 Iss 223 - simummalqura.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -17087,7 +17087,7 @@
    "title": "Sīrat al Nabī Muḥammad. سيرة النبي محمد - bv057",
    "author": "",
    "type": "poetry",
-   "bytes": 33280,
+   "bytes": 30374,
    "path": "poetry/Sīrat al Nabī Muḥammad. سيرة النبي محمد - bv057.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -17195,7 +17195,7 @@
    "title": "Umm Al-Qura 1929-05-17: Iss 230",
    "author": "",
    "type": "poetry",
-   "bytes": 32728,
+   "bytes": 27827,
    "path": "poetry/Umm Al-Qura 1929-05-17 Iss 230.txt",
    "source_catalog": "https://archive.org/details/sim_umm-al-qura_1929-05-17_230",
    "title_source": "catalog"
@@ -17312,7 +17312,7 @@
    "title": "Umm Al Qura 1929 05 17 Iss 230 - simummalqura",
    "author": "",
    "type": "poetry",
-   "bytes": 32154,
+   "bytes": 29818,
    "path": "poetry/Umm Al Qura 1929 05 17 Iss 230 - simummalqura.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -17357,7 +17357,7 @@
    "title": "Albab Mukhtarah Min Kitab Abi Yusuf Yakoob",
    "author": "Abdul ,aziz",
    "type": "poetry",
-   "bytes": 31835,
+   "bytes": 29546,
    "path": "poetry/Albab Mukhtarah Min Kitab Abi Yusuf Yakoob.txt",
    "source_catalog": "https://archive.org/details/in.ernet.dli.2015.297050",
    "title_source": "catalog"
@@ -17492,7 +17492,7 @@
    "title": "Barid Al Hijaz 1924 1925 Vol 1 2 Iss 1 - simbaridalhi",
    "author": "",
    "type": "poetry",
-   "bytes": 31370,
+   "bytes": 28653,
    "path": "poetry/Barid Al Hijaz 1924 1925 Vol 1 2 Iss 1 - simbaridalhi.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -17618,7 +17618,7 @@
    "title": "Kitab Mat Tafaq Lafr Wakhtabah",
    "author": "Not Available",
    "type": "poetry",
-   "bytes": 30846,
+   "bytes": 29110,
    "path": "poetry/Kitab Mat Tafaq Lafr Wakhtabah.txt",
    "source_catalog": "https://archive.org/details/in.ernet.dli.2015.297051",
    "title_source": "catalog"
@@ -17708,7 +17708,7 @@
    "title": "الإلمام بأحاديث الأحكام ن1 - إبن دقيق العيد",
    "author": "أبو الفتح محمد بن علي ، إبن دقيق العيد القشيري القوصي 625هـ - 702هـ",
    "type": "poetry",
-   "bytes": 30390,
+   "bytes": 26937,
    "path": "poetry/الإلمام بأحاديث الأحكام ن1 - إبن دقيق العيد.txt",
    "source_catalog": "https://archive.org/details/1_20200225_20200225_1249",
    "title_source": "catalog"
@@ -17717,7 +17717,7 @@
    "title": "[al Kāfiyah] - ldpd14649875",
    "author": "",
    "type": "poetry",
-   "bytes": 30321,
+   "bytes": 26606,
    "path": "poetry/[al Kāfiyah] - ldpd14649875.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -17825,7 +17825,7 @@
    "title": "Barid Al Hijaz 1924 1925 Vol 1 2 Iss 38 - simbaridalhi",
    "author": "",
    "type": "poetry",
-   "bytes": 29691,
+   "bytes": 25968,
    "path": "poetry/Barid Al Hijaz 1924 1925 Vol 1 2 Iss 38 - simbaridalhi.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -17897,7 +17897,7 @@
    "title": "Barid Al Hijaz 1924 1925 Vol 1 2 Iss 34 - simbaridalhi",
    "author": "",
    "type": "poetry",
-   "bytes": 29202,
+   "bytes": 27133,
    "path": "poetry/Barid Al Hijaz 1924 1925 Vol 1 2 Iss 34 - simbaridalhi.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -17915,7 +17915,7 @@
    "title": "al-Arban f tkd ad al-alt al-farzah bil-jamah f al-masjid farz namz ko masjid men jamat ke",
    "author": "",
    "type": "poetry",
-   "bytes": 29080,
+   "bytes": 27176,
    "path": "poetry/al-Arban f tkd ad al-alt al-farzah bil-jamah f al-masjid farz namz ko masjid men jamat ke.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -18005,7 +18005,7 @@
    "title": "Barid Al Hijaz 1924 1925 Vol 1 2 Iss 10 - simbaridalhi",
    "author": "",
    "type": "poetry",
-   "bytes": 28537,
+   "bytes": 25489,
    "path": "poetry/Barid Al Hijaz 1924 1925 Vol 1 2 Iss 10 - simbaridalhi.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -18014,7 +18014,7 @@
    "title": "Barid Al Hijaz 1924 1925 Vol 1 2 Iss 23 - simbaridalhi",
    "author": "",
    "type": "poetry",
-   "bytes": 28444,
+   "bytes": 25301,
    "path": "poetry/Barid Al Hijaz 1924 1925 Vol 1 2 Iss 23 - simbaridalhi.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -18068,7 +18068,7 @@
    "title": "Barid Al Hijaz 1924 1925 Vol 1 2 Iss 37 - simbaridalhi",
    "author": "",
    "type": "poetry",
-   "bytes": 28092,
+   "bytes": 24349,
    "path": "poetry/Barid Al Hijaz 1924 1925 Vol 1 2 Iss 37 - simbaridalhi.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -18293,7 +18293,7 @@
    "title": "Barid Al Hijaz 1924 1925 Vol 1 2 Iss 55 - simbaridalhi",
    "author": "",
    "type": "poetry",
-   "bytes": 26501,
+   "bytes": 25246,
    "path": "poetry/Barid Al Hijaz 1924 1925 Vol 1 2 Iss 55 - simbaridalhi.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -18347,7 +18347,7 @@
    "title": "فانوس",
    "author": "مكتبة سمير",
    "type": "poetry",
-   "bytes": 26212,
+   "bytes": 20908,
    "path": "poetry/فانوس.txt",
    "source_catalog": "https://archive.org/details/1_20261007_20261007_0759",
    "title_source": "catalog"
@@ -18401,7 +18401,7 @@
    "title": "حياة الاخوين الخوراسقف بطرس حبيقه و الاباتي يوسف حبيقه و مآثرهما و آثارهما",
    "author": "خبير مخلص",
    "type": "poetry",
-   "bytes": 25440,
+   "bytes": 23840,
    "path": "poetry/حياة الاخوين الخوراسقف بطرس حبيقه و الاباتي يوسف حبيقه و مآثرهما و آثارهما.txt",
    "source_catalog": "https://archive.org/details/unset0000unse_z2r0",
    "title_source": "catalog"
@@ -18410,7 +18410,7 @@
    "title": "Barid Al Hijaz 1924 1925 Vol 1 2 Iss 50 - simbaridalhi",
    "author": "",
    "type": "poetry",
-   "bytes": 25254,
+   "bytes": 22323,
    "path": "poetry/Barid Al Hijaz 1924 1925 Vol 1 2 Iss 50 - simbaridalhi.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -18509,7 +18509,7 @@
    "title": "Barid Al Hijaz 1924 1925 Vol 1 2 Iss 31 - simbaridalhi",
    "author": "",
    "type": "poetry",
-   "bytes": 24681,
+   "bytes": 21883,
    "path": "poetry/Barid Al Hijaz 1924 1925 Vol 1 2 Iss 31 - simbaridalhi.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -18545,7 +18545,7 @@
    "title": "Barid Al Hijaz 1924 1925 Vol 1 2 Iss 42 - simbaridalhi",
    "author": "",
    "type": "poetry",
-   "bytes": 24426,
+   "bytes": 21007,
    "path": "poetry/Barid Al Hijaz 1924 1925 Vol 1 2 Iss 42 - simbaridalhi.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -18653,7 +18653,7 @@
    "title": "Barid Al Hijaz 1924 1925 Vol 1 2 Iss 21 - simbaridalhi",
    "author": "",
    "type": "poetry",
-   "bytes": 23803,
+   "bytes": 21845,
    "path": "poetry/Barid Al Hijaz 1924 1925 Vol 1 2 Iss 21 - simbaridalhi.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -18752,7 +18752,7 @@
    "title": "Barid Al Hijaz 1924 1925 Vol 1 2 Iss 52 - simbaridalhi",
    "author": "",
    "type": "poetry",
-   "bytes": 23079,
+   "bytes": 21044,
    "path": "poetry/Barid Al Hijaz 1924 1925 Vol 1 2 Iss 52 - simbaridalhi.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -18770,7 +18770,7 @@
    "title": "Barid Al Hijaz 1924 1925 Vol 1 2 Iss 15 - simbaridalhi",
    "author": "",
    "type": "poetry",
-   "bytes": 23061,
+   "bytes": 19802,
    "path": "poetry/Barid Al Hijaz 1924 1925 Vol 1 2 Iss 15 - simbaridalhi.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -18824,7 +18824,7 @@
    "title": "Deeroosul Ashyaa-w- Al -mahaawa Ratul -arbaayyatu",
    "author": "Mahboobur,rahmon",
    "type": "poetry",
-   "bytes": 22781,
+   "bytes": 19516,
    "path": "poetry/Deeroosul Ashyaa-w- Al -mahaawa Ratul -arbaayyatu.txt",
    "source_catalog": "https://archive.org/details/in.ernet.dli.2015.398862",
    "title_source": "catalog"
@@ -18833,7 +18833,7 @@
    "title": "Barid Al Hijaz 1924 1925 Vol 1 2 Iss 16 - simbaridalhi",
    "author": "",
    "type": "poetry",
-   "bytes": 22749,
+   "bytes": 20333,
    "path": "poetry/Barid Al Hijaz 1924 1925 Vol 1 2 Iss 16 - simbaridalhi.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -18923,7 +18923,7 @@
    "title": "جزء تبارك كامل آيات",
    "author": "AMINE ELGHAZI",
    "type": "poetry",
-   "bytes": 22147,
+   "bytes": 20156,
    "path": "poetry/جزء تبارك كامل آيات.txt",
    "source_catalog": "https://archive.org/details/0101-pdf_202304",
    "title_source": "catalog"
@@ -19058,7 +19058,7 @@
    "title": "هذا المولد الجليل حسن الشكل",
    "author": "",
    "type": "poetry",
-   "bytes": 21222,
+   "bytes": 19645,
    "path": "poetry/هذا المولد الجليل حسن الشكل.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -19148,7 +19148,7 @@
    "title": "مذكرة تأسيس الأطفال في اللغة العربية - الصف الأول الابتدائي",
    "author": "",
    "type": "poetry",
-   "bytes": 20474,
+   "bytes": 17202,
    "path": "poetry/مذكرة تأسيس الأطفال في اللغة العربية - الصف الأول الابتدائي.txt",
    "source_catalog": "https://archive.org/details/1st-grade-00006",
    "title_source": "catalog"
@@ -19166,7 +19166,7 @@
    "title": "شروط الصلاة وأركانها وواجباتها نسخة 1 ( 1)",
    "author": "Shyakh Haytham Sarhan",
    "type": "poetry",
-   "bytes": 20341,
+   "bytes": 19054,
    "path": "poetry/شروط الصلاة وأركانها وواجباتها نسخة 1 ( 1).txt",
    "source_catalog": "https://archive.org/details/1-1_20250814",
    "title_source": "catalog"
@@ -19211,7 +19211,7 @@
    "title": "Risālat al waẓāʼif al wāfiyah - ldpd15264381",
    "author": "",
    "type": "poetry",
-   "bytes": 20193,
+   "bytes": 16484,
    "path": "poetry/Risālat al waẓāʼif al wāfiyah - ldpd15264381.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -19301,7 +19301,7 @@
    "title": "الفاشوش فى احكام وحكايات قراقوش 532",
    "author": "",
    "type": "poetry",
-   "bytes": 19289,
+   "bytes": 18536,
    "path": "poetry/الفاشوش فى احكام وحكايات قراقوش 532.txt",
    "source_catalog": "https://archive.org/details/0269pdf532",
    "title_source": "catalog"
@@ -19310,7 +19310,7 @@
    "title": "Misykat Al Anwar Manuscript",
    "author": "Firmansyah djibran",
    "type": "poetry",
-   "bytes": 19278,
+   "bytes": 15406,
    "path": "poetry/Misykat Al Anwar Manuscript.txt",
    "source_catalog": "https://archive.org/details/ms-297-g-41m-a",
    "title_source": "catalog"
@@ -19346,7 +19346,7 @@
    "title": "النکت",
    "author": "",
    "type": "poetry",
-   "bytes": 19022,
+   "bytes": 15197,
    "path": "poetry/النکت.txt",
    "source_catalog": "https://archive.org/details/177_20191219",
    "title_source": "catalog"
@@ -19427,7 +19427,7 @@
    "title": "Dawate Aaman Min Mazlisun Islam",
    "author": "Not Available",
    "type": "poetry",
-   "bytes": 18108,
+   "bytes": 16457,
    "path": "poetry/Dawate Aaman Min Mazlisun Islam.txt",
    "source_catalog": "https://archive.org/details/in.ernet.dli.2015.297052",
    "title_source": "catalog"
@@ -19589,7 +19589,7 @@
    "title": "أعيان مديرية الشرقية من كتاب الدليل العصرى العام للقطر المصرى عام 1936م",
    "author": "السيد المعداوى",
    "type": "poetry",
-   "bytes": 16295,
+   "bytes": 14039,
    "path": "poetry/أعيان مديرية الشرقية من كتاب الدليل العصرى العام للقطر المصرى عام 1936م.txt",
    "source_catalog": "https://archive.org/details/1936_20250115",
    "title_source": "catalog"
@@ -19643,7 +19643,7 @@
    "title": "Gramática Copta",
    "author": "Moftah Iryan",
    "type": "poetry",
-   "bytes": 16055,
+   "bytes": 14268,
    "path": "poetry/Gramática Copta.txt",
    "source_catalog": "https://archive.org/details/gramatica-copta",
    "title_source": "catalog"
@@ -19697,7 +19697,7 @@
    "title": "مجلة مهدي (أ)",
    "author": "مجلة مهدي",
    "type": "poetry",
-   "bytes": 15784,
+   "bytes": 14861,
    "path": "poetry/مجلة مهدي (أ).txt",
    "source_catalog": "https://archive.org/details/1-1435",
    "title_source": "catalog"
@@ -19805,7 +19805,7 @@
    "title": "منظومة عدة الطلاب برسم الداني محدثة ومشكلة",
    "author": "",
    "type": "poetry",
-   "bytes": 14841,
+   "bytes": 12423,
    "path": "poetry/منظومة عدة الطلاب برسم الداني محدثة ومشكلة.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -19913,7 +19913,7 @@
    "title": "Al Ajrumia Fee Ilm-i-arabia",
    "author": "Abi,abdullah Mohammad",
    "type": "poetry",
-   "bytes": 14194,
+   "bytes": 12457,
    "path": "poetry/Al Ajrumia Fee Ilm-i-arabia.txt",
    "source_catalog": "https://archive.org/details/in.ernet.dli.2015.296974",
    "title_source": "catalog"
@@ -19940,7 +19940,7 @@
    "title": "Chohaly Hadies",
    "author": "Muhammed Anwarullah",
    "type": "poetry",
-   "bytes": 14047,
+   "bytes": 12370,
    "path": "poetry/Chohaly Hadies.txt",
    "source_catalog": "https://archive.org/details/in.ernet.dli.2015.361575",
    "title_source": "catalog"
@@ -19985,7 +19985,7 @@
    "title": "نظام جمعية النهضة السريانية الارثوذكسية تأسست سنة ١٩٢٨",
    "author": "جمعية النهضة السريانية الارثوذكسية (Author)",
    "type": "poetry",
-   "bytes": 13860,
+   "bytes": 12611,
    "path": "poetry/نظام جمعية النهضة السريانية الارثوذكسية تأسست سنة ١٩٢٨.txt",
    "source_catalog": "https://archive.org/details/unset0000auth_n5k7",
    "title_source": "catalog"
@@ -19994,7 +19994,7 @@
    "title": "ادوات الارشاد الاكاديمي لعضو هيئة التدريس على النظام ( 1)",
    "author": "",
    "type": "poetry",
-   "bytes": 13836,
+   "bytes": 11322,
    "path": "poetry/ادوات الارشاد الاكاديمي لعضو هيئة التدريس على النظام ( 1).txt",
    "source_catalog": "https://archive.org/details/1_20201111_20201111_0920",
    "title_source": "catalog"
@@ -20624,7 +20624,7 @@
    "title": "رسالة مختصرة في الحج والعمرة للسعدي نسخة 1 ( 1)",
    "author": "Shaykh Haytham Sarhaan",
    "type": "poetry",
-   "bytes": 10804,
+   "bytes": 10293,
    "path": "poetry/رسالة مختصرة في الحج والعمرة للسعدي نسخة 1 ( 1).txt",
    "source_catalog": "https://archive.org/details/1-1_20250817_20250817_0708",
    "title_source": "catalog"
@@ -20660,7 +20660,7 @@
    "title": "مذكرة المنتصف للفصل الأول 2018 2019",
    "author": "",
    "type": "poetry",
-   "bytes": 10691,
+   "bytes": 10069,
    "path": "poetry/مذكرة المنتصف للفصل الأول 2018 2019.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -20777,7 +20777,7 @@
    "title": "Jarsul Ghab",
    "author": "Ahmad Husan",
    "type": "poetry",
-   "bytes": 10055,
+   "bytes": 8553,
    "path": "poetry/Jarsul Ghab.txt",
    "source_catalog": "https://archive.org/details/dli.ernet.432075",
    "title_source": "catalog"
@@ -20975,7 +20975,7 @@
    "title": "Jarsul Ghab",
    "author": "Ahmad Husan",
    "type": "poetry",
-   "bytes": 9275,
+   "bytes": 8172,
    "path": "poetry/Jarsul Ghab (2).txt",
    "source_catalog": "https://archive.org/details/dli.ernet.432586",
    "title_source": "catalog"
@@ -21056,7 +21056,7 @@
    "title": "اقصى الاماني مختصرالتلخيص في المعاني والبيان والبديع",
    "author": "سماحة العلامة الشيخ عبد الكريم محمد المدرس",
    "type": "poetry",
-   "bytes": 9045,
+   "bytes": 8110,
    "path": "poetry/اقصى الاماني مختصرالتلخيص في المعاني والبيان والبديع.txt",
    "source_catalog": "https://archive.org/details/30_20200407",
    "title_source": "catalog"
@@ -21191,7 +21191,7 @@
    "title": "Toh Fa Khan Mazi",
    "author": "Muhammed Al Hussaini Syed",
    "type": "poetry",
-   "bytes": 8293,
+   "bytes": 7183,
    "path": "poetry/Toh Fa Khan Mazi.txt",
    "source_catalog": "https://archive.org/details/in.ernet.dli.2015.361604",
    "title_source": "catalog"
@@ -21317,7 +21317,7 @@
    "title": "Salaatul Mohammadiyah",
    "author": "Mohammad Hasan Khan Al Bareilvy",
    "type": "poetry",
-   "bytes": 7974,
+   "bytes": 6468,
    "path": "poetry/Salaatul Mohammadiyah.txt",
    "source_catalog": "https://archive.org/details/in.ernet.dli.2015.432707",
    "title_source": "catalog"
@@ -21443,7 +21443,7 @@
    "title": "رسالة الخواجة علي القوشجي في كشف غوامض الرسالة العضدية",
    "author": "سماحة العلامة الشيخ عبد الكريم محمد المدرس",
    "type": "poetry",
-   "bytes": 7615,
+   "bytes": 6796,
    "path": "poetry/رسالة الخواجة علي القوشجي في كشف غوامض الرسالة العضدية.txt",
    "source_catalog": "https://archive.org/details/080a_20200407",
    "title_source": "catalog"
@@ -21749,7 +21749,7 @@
    "title": "جمع الجوامع وشرحه لجلال الدين المحلي",
    "author": "سماحة العلامة الشيخ عبد الكريم محمد المدرس",
    "type": "poetry",
-   "bytes": 6888,
+   "bytes": 6270,
    "path": "poetry/جمع الجوامع وشرحه لجلال الدين المحلي.txt",
    "source_catalog": "https://archive.org/details/110_20200407",
    "title_source": "catalog"
@@ -21902,7 +21902,7 @@
    "title": "كراستي الجميلة للصف الأول الابتدائي الفصل الدراسي الأول 1444هـ",
    "author": "",
    "type": "poetry",
-   "bytes": 6577,
+   "bytes": 5588,
    "path": "poetry/كراستي الجميلة للصف الأول الابتدائي الفصل الدراسي الأول 1444هـ.txt",
    "source_catalog": "https://archive.org/details/1st-grade-00013",
    "title_source": "catalog"
@@ -22010,7 +22010,7 @@
    "title": "عملا صالحا في رمضان",
    "author": "",
    "type": "poetry",
-   "bytes": 6260,
+   "bytes": 5648,
    "path": "poetry/عملا صالحا في رمضان.txt",
    "source_catalog": "https://archive.org/details/173_20230702",
    "title_source": "catalog"
@@ -22055,7 +22055,7 @@
    "title": "كتاب للأطفال: يوميات ريحان وريحانة 1",
    "author": "علي البدري",
    "type": "poetry",
-   "bytes": 6154,
+   "bytes": 5409,
    "path": "poetry/كتاب للأطفال يوميات ريحان وريحانة 1.txt",
    "source_catalog": "https://archive.org/details/1_20251109_20251109_0750",
    "title_source": "catalog"
@@ -22109,7 +22109,7 @@
    "title": "البورصة المصرية تقرير التحليل الفنى من شركة عربية اون لاين ليوم الاربعاء 1 11 2017",
    "author": "شركة عربية اون لاين للوساطة فى الاوراق المالية",
    "type": "poetry",
-   "bytes": 6042,
+   "bytes": 5151,
    "path": "poetry/البورصة المصرية تقرير التحليل الفنى من شركة عربية اون لاين ليوم الاربعاء 1 11 2017.txt",
    "source_catalog": "https://archive.org/details/1112017Pdf",
    "title_source": "catalog"
@@ -22145,7 +22145,7 @@
    "title": "جوامع التسبيح د أحمد القرني 17 28",
    "author": "د. أحمد القرني",
    "type": "poetry",
-   "bytes": 5957,
+   "bytes": 5330,
    "path": "poetry/جوامع التسبيح د أحمد القرني 17 28.txt",
    "source_catalog": "https://archive.org/details/17-28_202404",
    "title_source": "catalog"
@@ -22163,7 +22163,7 @@
    "title": "سلسلة كريم",
    "author": "دار مكتبة المعارف",
    "type": "poetry",
-   "bytes": 5880,
+   "bytes": 5180,
    "path": "poetry/سلسلة كريم.txt",
    "source_catalog": "https://archive.org/details/02_20261117_202611",
    "title_source": "catalog"
@@ -22244,7 +22244,7 @@
    "title": "ملخص التربية الفنية (الرسم) للصف الأول الإعدادي الترم الثاني 2017",
    "author": "",
    "type": "poetry",
-   "bytes": 5621,
+   "bytes": 5525,
    "path": "poetry/ملخص التربية الفنية (الرسم) للصف الأول الإعدادي الترم الثاني 2017.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -22280,7 +22280,7 @@
    "title": "إختبار عملى الفصل الدراسى الثانى فيزياء الحادى عشر 11",
    "author": "",
    "type": "poetry",
-   "bytes": 5549,
+   "bytes": 5145,
    "path": "poetry/إختبار عملى الفصل الدراسى الثانى فيزياء الحادى عشر 11.txt",
    "source_catalog": "https://archive.org/details/11_20230415",
    "title_source": "catalog"
@@ -22487,7 +22487,7 @@
    "title": "مروج الأخبار في تراجم الأبرار",
    "author": "",
    "type": "prose",
-   "bytes": 5638934,
+   "bytes": 5569037,
    "path": "prose/مروج الأخبار في تراجم الأبرار.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -22784,7 +22784,7 @@
    "title": "مختلف الشيعة فى احكام الشريعة",
    "author": "",
    "type": "prose",
-   "bytes": 3708568,
+   "bytes": 3684928,
    "path": "prose/مختلف الشيعة فى احكام الشريعة.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -22856,7 +22856,7 @@
    "title": "السنة الثامنة من مجلة المشرق",
    "author": "",
    "type": "prose",
-   "bytes": 3551613,
+   "bytes": 3493026,
    "path": "prose/السنة الثامنة من مجلة المشرق.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -22937,7 +22937,7 @@
    "title": "السنة الثانية من مجلة المشرق",
    "author": "",
    "type": "prose",
-   "bytes": 3420978,
+   "bytes": 3368832,
    "path": "prose/السنة الثانية من مجلة المشرق.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -23072,7 +23072,7 @@
    "title": "المقتطف - المجلد العشرون",
    "author": "فارس نمر؛ يعقوب صروف",
    "type": "prose",
-   "bytes": 3240370,
+   "bytes": 3174322,
    "path": "prose/المقتطف - المجلد العشرون.txt",
    "source_catalog": "https://archive.org/details/AlMuktataf20",
    "title_source": "catalog"
@@ -23117,7 +23117,7 @@
    "title": "المقتطف - المجلد العشرون",
    "author": "",
    "type": "prose",
-   "bytes": 3202543,
+   "bytes": 3157337,
    "path": "prose/المقتطف - المجلد العشرون (2).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -23234,7 +23234,7 @@
    "title": "al Qāmūs al Muḥīṭ",
    "author": "",
    "type": "prose",
-   "bytes": 3061994,
+   "bytes": 2972329,
    "path": "prose/al Qāmūs al Muḥīṭ.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -23324,7 +23324,7 @@
    "title": "Encyclopedia of Islamic Paintings -ثروت عكاشة - موسوعة التصوير الإسلامي",
    "author": "",
    "type": "prose",
-   "bytes": 2986307,
+   "bytes": 2928207,
    "path": "prose/Encyclopedia of Islamic Paintings -ثروت عكاشة - موسوعة التصوير الإسلامي.txt",
    "source_catalog": "https://archive.org/details/02isart",
    "title_source": "catalog"
@@ -23468,7 +23468,7 @@
    "title": "المقتطف - المجلد السابع عشر",
    "author": "يعقوب صروف؛ فارس نمر",
    "type": "prose",
-   "bytes": 2776290,
+   "bytes": 2731565,
    "path": "prose/المقتطف - المجلد السابع عشر.txt",
    "source_catalog": "https://archive.org/details/AlMuktataf17",
    "title_source": "catalog"
@@ -23504,7 +23504,7 @@
    "title": "المقتطف - المجلد السابع عشر",
    "author": "",
    "type": "prose",
-   "bytes": 2753107,
+   "bytes": 2717928,
    "path": "prose/المقتطف - المجلد السابع عشر (2).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -24269,7 +24269,7 @@
    "title": "book1 6945",
    "author": "",
    "type": "prose",
-   "bytes": 2195790,
+   "bytes": 1801934,
    "path": "prose/book1 6945.txt",
    "source_catalog": "https://archive.org/details/165book1_6945",
    "title_source": "catalog"
@@ -24296,7 +24296,7 @@
    "title": "مفاتيح الاصول",
    "author": "",
    "type": "prose",
-   "bytes": 2184608,
+   "bytes": 2170851,
    "path": "prose/مفاتيح الاصول.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -25097,7 +25097,7 @@
    "title": "المقتطف - المجلد الرابع والعشرون",
    "author": "",
    "type": "prose",
-   "bytes": 1846180,
+   "bytes": 1819202,
    "path": "prose/المقتطف - المجلد الرابع والعشرون.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -25124,7 +25124,7 @@
    "title": "Kitāb Qāmūs al lughah",
    "author": "",
    "type": "prose",
-   "bytes": 1843730,
+   "bytes": 1801660,
    "path": "prose/Kitāb Qāmūs al lughah.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -25142,7 +25142,7 @@
    "title": "هذا كتاب مجمع البحرين",
    "author": "",
    "type": "prose",
-   "bytes": 1837673,
+   "bytes": 1820707,
    "path": "prose/هذا كتاب مجمع البحرين.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -25475,7 +25475,7 @@
    "title": "Ghaabura Al Endis Va Haaziruha Vol I",
    "author": "Mohd Kurd Ali",
    "type": "prose",
-   "bytes": 1723922,
+   "bytes": 1700253,
    "path": "prose/Ghaabura Al Endis Va Haaziruha Vol I.txt",
    "source_catalog": "https://archive.org/details/in.ernet.dli.2015.488411",
    "title_source": "catalog"
@@ -25529,7 +25529,7 @@
    "title": "Liber expugnationis regionum",
    "author": "Balād̲urī, Aḥmad b. Yaḥyā al- (Abū al-ʻAbbās Aḥmad b. Yaḥyā), -ca892",
    "type": "prose",
-   "bytes": 1711504,
+   "bytes": 1642637,
    "path": "prose/Liber expugnationis regionum.txt",
    "source_catalog": "https://archive.org/details/liberexpugnatio00goejgoog",
    "title_source": "catalog"
@@ -25889,7 +25889,7 @@
    "title": "كتاب جواهر الكلام شرح شرائع الاسلام",
    "author": "",
    "type": "prose",
-   "bytes": 1590658,
+   "bytes": 1573919,
    "path": "prose/كتاب جواهر الكلام شرح شرائع الاسلام.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -26177,7 +26177,7 @@
    "title": "فرنسا والوحدة العربية، 1945 2000 على محافظة",
    "author": "",
    "type": "prose",
-   "bytes": 1511445,
+   "bytes": 1388577,
    "path": "prose/فرنسا والوحدة العربية، 1945 2000 على محافظة.txt",
    "source_catalog": "https://archive.org/details/19452000",
    "title_source": "catalog"
@@ -26276,7 +26276,7 @@
    "title": "Trkh Sryah",
    "author": "Dibs, Ysuf, 1833-1907",
    "type": "prose",
-   "bytes": 1457630,
+   "bytes": 1414588,
    "path": "prose/Trkh Sryah.txt",
    "source_catalog": "https://archive.org/details/trkhsryah04dibsuoft",
    "title_source": "catalog"
@@ -26366,7 +26366,7 @@
    "title": "Min Tarikh Suriyath Al Jaza E Ul Rabay",
    "author": "Yousuf Al Dabis Rayes",
    "type": "prose",
-   "bytes": 1437287,
+   "bytes": 1379555,
    "path": "prose/Min Tarikh Suriyath Al Jaza E Ul Rabay.txt",
    "source_catalog": "https://archive.org/details/in.ernet.dli.2015.322823",
    "title_source": "catalog"
@@ -26510,7 +26510,7 @@
    "title": "المثنوي العربي النوري بديع الزمان سعيد النورسي",
    "author": "",
    "type": "prose",
-   "bytes": 1398378,
+   "bytes": 1353151,
    "path": "prose/المثنوي العربي النوري بديع الزمان سعيد النورسي.txt",
    "source_catalog": "https://archive.org/details/16_20221011",
    "title_source": "catalog"
@@ -27032,7 +27032,7 @@
    "title": "كتاب اكتفاء القنوع بما هو مطبوع من اشهر التآليف العر لغربية",
    "author": "",
    "type": "prose",
-   "bytes": 1271332,
+   "bytes": 1242990,
    "path": "prose/كتاب اكتفاء القنوع بما هو مطبوع من اشهر التآليف العر لغربية.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -27050,7 +27050,7 @@
    "title": "Al Nujumuz Zahira Fi Mulokilmisri Wal Qahira",
    "author": "Jamaluddeen Abul Mahasin Yosuf Bin Tagarri Bardi Al Anabiki",
    "type": "prose",
-   "bytes": 1268501,
+   "bytes": 1199744,
    "path": "prose/Al Nujumuz Zahira Fi Mulokilmisri Wal Qahira.txt",
    "source_catalog": "https://archive.org/details/in.ernet.dli.2015.432829",
    "title_source": "catalog"
@@ -27482,7 +27482,7 @@
    "title": "كتاب الروض العطر الأنفاس بأخبار الصالحين من أهل فاس",
    "author": "",
    "type": "prose",
-   "bytes": 1191154,
+   "bytes": 1159521,
    "path": "prose/كتاب الروض العطر الأنفاس بأخبار الصالحين من أهل فاس.txt",
    "source_catalog": "https://archive.org/details/010288",
    "title_source": "catalog"
@@ -27617,7 +27617,7 @@
    "title": "القسطنطينية المدينة التي اشتهاها العالم (1453-1924) (ج-2) -فليب مانسيل",
    "author": "aghiras",
    "type": "prose",
-   "bytes": 1174526,
+   "bytes": 1148521,
    "path": "prose/القسطنطينية المدينة التي اشتهاها العالم (1453-1924) (ج-2) -فليب مانسيل.txt",
    "source_catalog": "https://archive.org/details/1453-1924-2",
    "title_source": "catalog"
@@ -28067,7 +28067,7 @@
    "title": "The History of the conquest of Egypt, North Africa Spain",
    "author": "",
    "type": "prose",
-   "bytes": 1111739,
+   "bytes": 917969,
    "path": "prose/The History of the conquest of Egypt, North Africa Spain.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -28265,7 +28265,7 @@
    "title": "عصام نصار وسليم تماري القدس العثمانية في المذكرات الجوهرية، الكتاب الأول من مذكرات المسيقي واصف جوهرية، 1904 1917",
    "author": "أبوعبدو البغل",
    "type": "prose",
-   "bytes": 1084230,
+   "bytes": 1071975,
    "path": "prose/عصام نصار وسليم تماري القدس العثمانية في المذكرات الجوهرية، الكتاب الأول من مذكرات المسيقي واصف جوهرية، 1904 1917.txt",
    "source_catalog": "https://archive.org/details/1904-1917_202205",
    "title_source": "catalog"
@@ -28292,7 +28292,7 @@
    "title": "كتاب نخبة الدهر في عجائب البر و البحر",
    "author": "",
    "type": "prose",
-   "bytes": 1075966,
+   "bytes": 862790,
    "path": "prose/كتاب نخبة الدهر في عجائب البر و البحر.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -28355,7 +28355,7 @@
    "title": "أحمد مصطفى أبو حاكمة تاريخ الكويت الحديث، 1163 1385 هجرية 1750 1965م",
    "author": "musabaqat.wamaarifa",
    "type": "prose",
-   "bytes": 1066716,
+   "bytes": 1039664,
    "path": "prose/أحمد مصطفى أبو حاكمة تاريخ الكويت الحديث، 1163 1385 هجرية 1750 1965م.txt",
    "source_catalog": "https://archive.org/details/1163-1385-1750-1965",
    "title_source": "catalog"
@@ -28805,7 +28805,7 @@
    "title": "الألقاب وأسماء الحرف والوظائف في ضوء البردیات العربیة ج 1 د. سعيد مغاورى",
    "author": "",
    "type": "prose",
-   "bytes": 1014265,
+   "bytes": 993455,
    "path": "prose/الألقاب وأسماء الحرف والوظائف في ضوء البردیات العربیة ج 1 د. سعيد مغاورى.txt",
    "source_catalog": "https://archive.org/details/1._20200313",
    "title_source": "catalog"
@@ -28922,7 +28922,7 @@
    "title": "بلاد ما بين النهرين الحضارتان البابلية والاشورية",
    "author": "",
    "type": "prose",
-   "bytes": 999813,
+   "bytes": 962847,
    "path": "prose/بلاد ما بين النهرين الحضارتان البابلية والاشورية.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -29030,7 +29030,7 @@
    "title": "Min Kitab Neel Al Mareb Sharah Daleel Al Talib",
    "author": "Shaik_abdul_qader",
    "type": "prose",
-   "bytes": 990537,
+   "bytes": 963321,
    "path": "prose/Min Kitab Neel Al Mareb Sharah Daleel Al Talib.txt",
    "source_catalog": "https://archive.org/details/in.ernet.dli.2015.323600",
    "title_source": "catalog"
@@ -29255,7 +29255,7 @@
    "title": "الجزء الاول من كتاب الاشتقاق",
    "author": "",
    "type": "prose",
-   "bytes": 970141,
+   "bytes": 942413,
    "path": "prose/الجزء الاول من كتاب الاشتقاق.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -29372,7 +29372,7 @@
    "title": "الاثار الباقية عن القرون الخالية",
    "author": "",
    "type": "prose",
-   "bytes": 953370,
+   "bytes": 782190,
    "path": "prose/الاثار الباقية عن القرون الخالية (3).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -29615,7 +29615,7 @@
    "title": "هلال وراء الغيوم الولايات المتحدة والعالم المسلم 1776 1815م تراث حروب البربر - روبرت جي أليسون",
    "author": "Maktbty",
    "type": "prose",
-   "bytes": 929363,
+   "bytes": 908342,
    "path": "prose/هلال وراء الغيوم الولايات المتحدة والعالم المسلم 1776 1815م تراث حروب البربر - روبرت جي أليسون.txt",
    "source_catalog": "https://archive.org/details/1776-1815",
    "title_source": "catalog"
@@ -29633,7 +29633,7 @@
    "title": "book1 12663",
    "author": "",
    "type": "prose",
-   "bytes": 928841,
+   "bytes": 767703,
    "path": "prose/book1 12663.txt",
    "source_catalog": "https://archive.org/details/161book1_12663",
    "title_source": "catalog"
@@ -29777,7 +29777,7 @@
    "title": "كتاب 04 التسويق السلع والأسعار الجزء الرابع فيليب كوتلر",
    "author": "",
    "type": "prose",
-   "bytes": 906274,
+   "bytes": 890517,
    "path": "prose/كتاب 04 التسويق السلع والأسعار الجزء الرابع فيليب كوتلر.txt",
    "source_catalog": "https://archive.org/details/04_20240712",
    "title_source": "catalog"
@@ -30020,7 +30020,7 @@
    "title": "ميثاق 1943، تجذر الهوية الوطنية اللبنانية الخوري باسم الراعي",
    "author": "",
    "type": "prose",
-   "bytes": 885340,
+   "bytes": 791809,
    "path": "prose/ميثاق 1943، تجذر الهوية الوطنية اللبنانية الخوري باسم الراعي.txt",
    "source_catalog": "https://archive.org/details/1943943",
    "title_source": "catalog"
@@ -30101,7 +30101,7 @@
    "title": "كتاب رياض المختار مرآة الميقات والادوار",
    "author": "",
    "type": "prose",
-   "bytes": 871213,
+   "bytes": 837470,
    "path": "prose/كتاب رياض المختار مرآة الميقات والادوار (2).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -30173,7 +30173,7 @@
    "title": "الحدائق الندية فى شرح الفوز الصمدية",
    "author": "",
    "type": "prose",
-   "bytes": 861447,
+   "bytes": 853223,
    "path": "prose/الحدائق الندية فى شرح الفوز الصمدية.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -30218,7 +30218,7 @@
    "title": "الخلاصة الطبية",
    "author": "",
    "type": "prose",
-   "bytes": 857824,
+   "bytes": 839014,
    "path": "prose/الخلاصة الطبية.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -30362,7 +30362,7 @@
    "title": "العلاقات الامريكية الروسية بعد الحرب الباردة - طارق محمد ذنون الطائي",
    "author": "aghiras",
    "type": "prose",
-   "bytes": 840654,
+   "bytes": 826646,
    "path": "prose/العلاقات الامريكية الروسية بعد الحرب الباردة - طارق محمد ذنون الطائي.txt",
    "source_catalog": "https://archive.org/details/1-2012_202105",
    "title_source": "catalog"
@@ -30578,7 +30578,7 @@
    "title": "موسوعة الحرب الحديثة - روجر باركنسن",
    "author": "Maktbty",
    "type": "prose",
-   "bytes": 820548,
+   "bytes": 805436,
    "path": "prose/موسوعة الحرب الحديثة - روجر باركنسن.txt",
    "source_catalog": "https://archive.org/details/1_20200927_20200927_0855",
    "title_source": "catalog"
@@ -30911,7 +30911,7 @@
    "title": "‎⁨الميزان بين السنة و الشيعة يوسف عارف الحاج محمد 2004⁩",
    "author": "",
    "type": "prose",
-   "bytes": 795877,
+   "bytes": 779432,
    "path": "prose/‎⁨الميزان بين السنة و الشيعة يوسف عارف الحاج محمد 2004⁩.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -31100,7 +31100,7 @@
    "title": "مجهول- تاريخ الأندلس - دراسة وتحقيق د.عبد القادر بوباية",
    "author": "",
    "type": "prose",
-   "bytes": 783833,
+   "bytes": 768457,
    "path": "prose/مجهول- تاريخ الأندلس - دراسة وتحقيق د.عبد القادر بوباية.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -31145,7 +31145,7 @@
    "title": "فرائد اللغة",
    "author": "",
    "type": "prose",
-   "bytes": 780209,
+   "bytes": 758791,
    "path": "prose/فرائد اللغة.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -31658,7 +31658,7 @@
    "title": "Kitab Taqveem Albaladan",
    "author": "Imad Uddin Isamail",
    "type": "prose",
-   "bytes": 744211,
+   "bytes": 722081,
    "path": "prose/Kitab Taqveem Albaladan.txt",
    "source_catalog": "https://archive.org/details/in.ernet.dli.2015.361314",
    "title_source": "catalog"
@@ -31667,7 +31667,7 @@
    "title": "المسلمون في الاندلس (ثلاثة أجزاء)- رينهرت دوزي",
    "author": "aghiras",
    "type": "prose",
-   "bytes": 743826,
+   "bytes": 731129,
    "path": "prose/المسلمون في الاندلس (ثلاثة أجزاء)- رينهرت دوزي.txt",
    "source_catalog": "https://archive.org/details/1-.._20220101",
    "title_source": "catalog"
@@ -31712,7 +31712,7 @@
    "title": "book1 1789",
    "author": "",
    "type": "prose",
-   "bytes": 741519,
+   "bytes": 702888,
    "path": "prose/book1 1789.txt",
    "source_catalog": "https://archive.org/details/131book1_1789",
    "title_source": "catalog"
@@ -31730,7 +31730,7 @@
    "title": "Al Taj Fi Akhlaq Al Malook",
    "author": "Al Muhaqqiq Ahmad Zaki Basha",
    "type": "prose",
-   "bytes": 740718,
+   "bytes": 707028,
    "path": "prose/Al Taj Fi Akhlaq Al Malook.txt",
    "source_catalog": "https://archive.org/details/in.ernet.dli.2015.432704",
    "title_source": "catalog"
@@ -31964,7 +31964,7 @@
    "title": "الإكليل 10 طبعة قديمة",
    "author": "الإكليل",
    "type": "prose",
-   "bytes": 725827,
+   "bytes": 696741,
    "path": "prose/الإكليل 10 طبعة قديمة.txt",
    "source_catalog": "https://archive.org/details/10_20220215_20220215_1529",
    "title_source": "catalog"
@@ -32306,7 +32306,7 @@
    "title": "كتاب كيف تكتب بحثا علميا و تنشره روبرت داي و بابرا جستل",
    "author": "",
    "type": "prose",
-   "bytes": 701119,
+   "bytes": 671205,
    "path": "prose/كتاب كيف تكتب بحثا علميا و تنشره روبرت داي و بابرا جستل.txt",
    "source_catalog": "https://archive.org/details/00109pdf",
    "title_source": "catalog"
@@ -32315,7 +32315,7 @@
    "title": "موقف جامعة الدول العربية من القضية الفلسطينية من خلال القرارات و البيانات الصادرة، 1987 2006 محمد محمود المغني",
    "author": "",
    "type": "prose",
-   "bytes": 700898,
+   "bytes": 684699,
    "path": "prose/موقف جامعة الدول العربية من القضية الفلسطينية من خلال القرارات و البيانات الصادرة، 1987 2006 محمد محمود المغني.txt",
    "source_catalog": "https://archive.org/details/1987-2006",
    "title_source": "catalog"
@@ -32324,7 +32324,7 @@
    "title": "الجزء الأول من كنز الرغائب في منتخبات الجوائب",
    "author": "",
    "type": "prose",
-   "bytes": 700890,
+   "bytes": 688870,
    "path": "prose/الجزء الأول من كنز الرغائب في منتخبات الجوائب.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -32333,7 +32333,7 @@
    "title": "موقف جامعة الدول العربية من القضية الفلسطينية من خلال القرارات و البيانات الصادرة، 1987 2006 محمد محمود المغني",
    "author": "",
    "type": "prose",
-   "bytes": 699629,
+   "bytes": 683580,
    "path": "prose/موقف جامعة الدول العربية من القضية الفلسطينية من خلال القرارات و البيانات الصادرة، 1987 2006 محمد محمود المغني (2).txt",
    "source_catalog": "https://archive.org/details/19872006",
    "title_source": "catalog"
@@ -32432,7 +32432,7 @@
    "title": "تعديل سلوك الأطفال التوحديين النظرية و التطبيق",
    "author": "",
    "type": "prose",
-   "bytes": 690469,
+   "bytes": 604556,
    "path": "prose/تعديل سلوك الأطفال التوحديين النظرية و التطبيق.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -32549,7 +32549,7 @@
    "title": "هذا كتاب الامالى، المشهور، بالمجالس",
    "author": "",
    "type": "prose",
-   "bytes": 683202,
+   "bytes": 678780,
    "path": "prose/هذا كتاب الامالى، المشهور، بالمجالس.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -32765,7 +32765,7 @@
    "title": "طور مستقبلك الإعلامي بمعرفة لغة الجسد في المجال الاعلامي",
    "author": "",
    "type": "prose",
-   "bytes": 666998,
+   "bytes": 651851,
    "path": "prose/طور مستقبلك الإعلامي بمعرفة لغة الجسد في المجال الاعلامي.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -32819,7 +32819,7 @@
    "title": "Al Risail Fi Al Asrai Muavi",
    "author": "Abdullah Bin Abbas",
    "type": "prose",
-   "bytes": 662600,
+   "bytes": 647951,
    "path": "prose/Al Risail Fi Al Asrai Muavi.txt",
    "source_catalog": "https://archive.org/details/in.ernet.dli.2015.323234",
    "title_source": "catalog"
@@ -33377,7 +33377,7 @@
    "title": "كتاب أسس علم اللغة ماريو باي",
    "author": "",
    "type": "prose",
-   "bytes": 616593,
+   "bytes": 590174,
    "path": "prose/كتاب أسس علم اللغة ماريو باي.txt",
    "source_catalog": "https://archive.org/details/0256pdf_201912",
    "title_source": "catalog"
@@ -33422,7 +33422,7 @@
    "title": "هذه تعليقة رشيقة لطيفة للعالم النحرير والفاضل الب لب على",
    "author": "",
    "type": "prose",
-   "bytes": 616158,
+   "bytes": 606046,
    "path": "prose/هذه تعليقة رشيقة لطيفة للعالم النحرير والفاضل الب لب على.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -33467,7 +33467,7 @@
    "title": "ادارة المعرفة ودورها في بناء الاستراتيجيات التسويقية دراسة ميدانية 835",
    "author": "",
    "type": "prose",
-   "bytes": 614137,
+   "bytes": 556508,
    "path": "prose/ادارة المعرفة ودورها في بناء الاستراتيجيات التسويقية دراسة ميدانية 835.txt",
    "source_catalog": "https://archive.org/details/0427pdf835",
    "title_source": "catalog"
@@ -33602,7 +33602,7 @@
    "title": "الهيلينية في مصر بحث فى وسائل انتشارها وعوامل اضمح فتح ال",
    "author": "",
    "type": "prose",
-   "bytes": 606724,
+   "bytes": 568597,
    "path": "prose/الهيلينية في مصر بحث فى وسائل انتشارها وعوامل اضمح فتح ال.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -33674,7 +33674,7 @@
    "title": "هذا كتاب مشكلات العلوم",
    "author": "",
    "type": "prose",
-   "bytes": 602888,
+   "bytes": 597858,
    "path": "prose/هذا كتاب مشكلات العلوم.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -33926,7 +33926,7 @@
    "title": "سلسلة ملحمة البحور السبعة - كاملة",
    "author": "",
    "type": "prose",
-   "bytes": 593927,
+   "bytes": 581095,
    "path": "prose/سلسلة ملحمة البحور السبعة - كاملة.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -33971,7 +33971,7 @@
    "title": "صالح بلحاج أزمات جبهة التحرير الوطني وصراع السلطة 1956 1965",
    "author": "أبوعبدو البغل",
    "type": "prose",
-   "bytes": 590666,
+   "bytes": 580071,
    "path": "prose/صالح بلحاج أزمات جبهة التحرير الوطني وصراع السلطة 1956 1965.txt",
    "source_catalog": "https://archive.org/details/1956-1965_202203",
    "title_source": "catalog"
@@ -34043,7 +34043,7 @@
    "title": "كتاب الامانات والاعتقادات",
    "author": "",
    "type": "prose",
-   "bytes": 587873,
+   "bytes": 548913,
    "path": "prose/كتاب الامانات والاعتقادات (2).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -34133,7 +34133,7 @@
    "title": "Jamiut Tawareekh",
    "author": "Abu Ali Al Muhsin Bin Ali Ibn-e-mohammad Bin Abi Al Faham Al Tannukhi",
    "type": "prose",
-   "bytes": 582414,
+   "bytes": 567903,
    "path": "prose/Jamiut Tawareekh.txt",
    "source_catalog": "https://archive.org/details/in.ernet.dli.2015.432047",
    "title_source": "catalog"
@@ -34277,7 +34277,7 @@
    "title": "تمرين الميدان وتمرينات الخلاء للبيادة",
    "author": "",
    "type": "prose",
-   "bytes": 576669,
+   "bytes": 564070,
    "path": "prose/تمرين الميدان وتمرينات الخلاء للبيادة.txt",
    "source_catalog": "https://archive.org/details/tmrin_almidan",
    "title_source": "catalog"
@@ -34529,7 +34529,7 @@
    "title": "الاستشرلق نصوص إستشراقية أنجليزية عن الإٍسلام كتاب",
    "author": "",
    "type": "prose",
-   "bytes": 562541,
+   "bytes": 446891,
    "path": "prose/الاستشرلق نصوص إستشراقية أنجليزية عن الإٍسلام كتاب.txt",
    "source_catalog": "https://archive.org/details/0490Pdf_201804",
    "title_source": "catalog"
@@ -34619,7 +34619,7 @@
    "title": "بي453بي6غل7",
    "author": "",
    "type": "prose",
-   "bytes": 555656,
+   "bytes": 547280,
    "path": "prose/بي453بي6غل7.txt",
    "source_catalog": "https://archive.org/details/0_20240208_20240208_2324",
    "title_source": "catalog"
@@ -35015,7 +35015,7 @@
    "title": "إدارة المعرفة في المؤسسة دراسة ميدانية للمؤسسات العمومية الإقتصادية في الجزائر 828",
    "author": "",
    "type": "prose",
-   "bytes": 538901,
+   "bytes": 467400,
    "path": "prose/إدارة المعرفة في المؤسسة دراسة ميدانية للمؤسسات العمومية الإقتصادية في الجزائر 828.txt",
    "source_catalog": "https://archive.org/details/0423pdf828",
    "title_source": "catalog"
@@ -35411,7 +35411,7 @@
    "title": "الغزو الأجنبي لأفغانستان في القرون الثلاثة الأخيرة - إبراهيم عبد الطالب",
    "author": "aghiras",
    "type": "prose",
-   "bytes": 514196,
+   "bytes": 506276,
    "path": "prose/الغزو الأجنبي لأفغانستان في القرون الثلاثة الأخيرة - إبراهيم عبد الطالب.txt",
    "source_catalog": "https://archive.org/details/1-2009_202011",
    "title_source": "catalog"
@@ -35420,7 +35420,7 @@
    "title": "شكراً أيها الأعداء Z كتاب",
    "author": "",
    "type": "prose",
-   "bytes": 513930,
+   "bytes": 502658,
    "path": "prose/شكراً أيها الأعداء Z كتاب.txt",
    "source_catalog": "https://archive.org/details/0878ZPdf",
    "title_source": "catalog"
@@ -35735,7 +35735,7 @@
    "title": "book1 13934",
    "author": "",
    "type": "prose",
-   "bytes": 498573,
+   "bytes": 478564,
    "path": "prose/book1 13934.txt",
    "source_catalog": "https://archive.org/details/147book1_13934",
    "title_source": "catalog"
@@ -36167,7 +36167,7 @@
    "title": "كتاب الاعتبار لاسامة بن منقذ ط 1889 P.d.f كتاب 5145",
    "author": "",
    "type": "prose",
-   "bytes": 473407,
+   "bytes": 424700,
    "path": "prose/كتاب الاعتبار لاسامة بن منقذ ط 1889 P.d.f كتاب 5145.txt",
    "source_catalog": "https://archive.org/details/1889p.d.f5145",
    "title_source": "catalog"
@@ -36338,7 +36338,7 @@
    "title": "شخصية أثرت في الحياة الفنية",
    "author": "",
    "type": "prose",
-   "bytes": 464807,
+   "bytes": 451247,
    "path": "prose/شخصية أثرت في الحياة الفنية.txt",
    "source_catalog": "https://archive.org/details/100_20210702_202107",
    "title_source": "catalog"
@@ -36347,7 +36347,7 @@
    "title": "Nuzhath Al Mushtakh",
    "author": "Yousuf Darkhallah Ghaniimah",
    "type": "prose",
-   "bytes": 464144,
+   "bytes": 451130,
    "path": "prose/Nuzhath Al Mushtakh.txt",
    "source_catalog": "https://archive.org/details/in.ernet.dli.2015.488636",
    "title_source": "catalog"
@@ -36383,7 +36383,7 @@
    "title": "الكتاب الذي سيغير إلى الأبد أفكارنا حول الكتاب المقدس ( 1)",
    "author": "ماورو بيجلينو",
    "type": "prose",
-   "bytes": 461380,
+   "bytes": 446432,
    "path": "prose/الكتاب الذي سيغير إلى الأبد أفكارنا حول الكتاب المقدس ( 1).txt",
    "source_catalog": "https://archive.org/details/1_20240305_20240305_1035",
    "title_source": "catalog"
@@ -36509,7 +36509,7 @@
    "title": "آثار الأقصر 1",
    "author": "",
    "type": "prose",
-   "bytes": 450895,
+   "bytes": 426360,
    "path": "prose/آثار الأقصر 1.txt",
    "source_catalog": "https://archive.org/details/1_20250202_20250202_1711",
    "title_source": "catalog"
@@ -36887,7 +36887,7 @@
    "title": "الإرشاد الأسري للأطفال المعاقين عقليا القابلين للتعلم",
    "author": "",
    "type": "prose",
-   "bytes": 434700,
+   "bytes": 412854,
    "path": "prose/الإرشاد الأسري للأطفال المعاقين عقليا القابلين للتعلم.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -36905,7 +36905,7 @@
    "title": "الإعاقة العقلية و مهارات الحياة في ضوء نظرية العقل 1",
    "author": "",
    "type": "prose",
-   "bytes": 434253,
+   "bytes": 384343,
    "path": "prose/الإعاقة العقلية و مهارات الحياة في ضوء نظرية العقل 1.txt",
    "source_catalog": "https://archive.org/details/1_20220207",
    "title_source": "catalog"
@@ -37355,7 +37355,7 @@
    "title": "فاطمة قدورة الشامي عارف بك النعماني 1882 1955, وثائق حول العلاقات اللبنانية السورية الفرنسية",
    "author": "musabaqat.wamaarifa",
    "type": "prose",
-   "bytes": 410036,
+   "bytes": 400381,
    "path": "prose/فاطمة قدورة الشامي عارف بك النعماني 1882 1955, وثائق حول العلاقات اللبنانية السورية الفرنسية.txt",
    "source_catalog": "https://archive.org/details/1882-1955",
    "title_source": "catalog"
@@ -37526,7 +37526,7 @@
    "title": "منيجيل",
    "author": "",
    "type": "prose",
-   "bytes": 402806,
+   "bytes": 392953,
    "path": "prose/منيجيل.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -37742,7 +37742,7 @@
    "title": "موقف الاردن من الحرب العراقية الايرانية 1980 1988",
    "author": "شوكت طه شاهين",
    "type": "prose",
-   "bytes": 392589,
+   "bytes": 371348,
    "path": "prose/موقف الاردن من الحرب العراقية الايرانية 1980 1988.txt",
    "source_catalog": "https://archive.org/details/1980-1988",
    "title_source": "catalog"
@@ -38012,7 +38012,7 @@
    "title": "ملفات سرية من داخل العيادة النفسية اسماء علاءالدين",
    "author": "Azk",
    "type": "prose",
-   "bytes": 382263,
+   "bytes": 371078,
    "path": "prose/ملفات سرية من داخل العيادة النفسية اسماء علاءالدين.txt",
    "source_catalog": "https://archive.org/details/1_20250622_20250622_0757",
    "title_source": "catalog"
@@ -38309,7 +38309,7 @@
    "title": "مطك",
    "author": "",
    "type": "prose",
-   "bytes": 368340,
+   "bytes": 307889,
    "path": "prose/مطك.txt",
    "source_catalog": "https://archive.org/details/0_20231231_20231231_1713",
    "title_source": "catalog"
@@ -38462,7 +38462,7 @@
    "title": "كتاب الاستعارة في الخطاب الصوفي",
    "author": "",
    "type": "prose",
-   "bytes": 363185,
+   "bytes": 356758,
    "path": "prose/كتاب الاستعارة في الخطاب الصوفي.txt",
    "source_catalog": "https://archive.org/details/0904pdf_201912",
    "title_source": "catalog"
@@ -38741,7 +38741,7 @@
    "title": "هذا كتاب فتح الخبير اللطيف بشرح متن الترصيف",
    "author": "",
    "type": "prose",
-   "bytes": 352198,
+   "bytes": 347392,
    "path": "prose/هذا كتاب فتح الخبير اللطيف بشرح متن الترصيف.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -39398,7 +39398,7 @@
    "title": "مجلة ابنة الإسلام 12 الجودة العالية",
    "author": "مجلة ابنة الإسلام 12 الجودة العالية",
    "type": "prose",
-   "bytes": 329882,
+   "bytes": 297258,
    "path": "prose/مجلة ابنة الإسلام 12 الجودة العالية.txt",
    "source_catalog": "https://archive.org/details/12_20200121",
    "title_source": "catalog"
@@ -39695,7 +39695,7 @@
    "title": "دليل ايطاليا - مصور",
    "author": "",
    "type": "prose",
-   "bytes": 318771,
+   "bytes": 299941,
    "path": "prose/دليل ايطاليا - مصور.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -39947,7 +39947,7 @@
    "title": "جيش الشرق (الجنود الفرنسيون في مصر 1798-1801) - تيري كرودي",
    "author": "aghiras",
    "type": "prose",
-   "bytes": 306872,
+   "bytes": 299117,
    "path": "prose/جيش الشرق (الجنود الفرنسيون في مصر 1798-1801) - تيري كرودي.txt",
    "source_catalog": "https://archive.org/details/1798-1801",
    "title_source": "catalog"
@@ -39992,7 +39992,7 @@
    "title": "مناقب عمر بن عبد العزيز",
    "author": "\"ابن الجوزي، عبد الرحمن بن علي\"",
    "type": "prose",
-   "bytes": 305145,
+   "bytes": 235357,
    "path": "prose/مناقب عمر بن عبد العزيز.txt",
    "source_catalog": "https://archive.org/details/AAlexandrina-072589",
    "title_source": "catalog"
@@ -41954,7 +41954,7 @@
    "title": "ياسر عرفات ودوره في تطور النضال الفلسطيني 1964م 2004م عيسات نجاة",
    "author": "",
    "type": "prose",
-   "bytes": 234214,
+   "bytes": 230280,
    "path": "prose/ياسر عرفات ودوره في تطور النضال الفلسطيني 1964م 2004م عيسات نجاة.txt",
    "source_catalog": "https://archive.org/details/1964-2004",
    "title_source": "catalog"
@@ -43592,7 +43592,7 @@
    "title": "شرح العالم العلامة الحبر البحر الفهامة الامام القدوة الرب",
    "author": "",
    "type": "prose",
-   "bytes": 182327,
+   "bytes": 178533,
    "path": "prose/شرح العالم العلامة الحبر البحر الفهامة الامام القدوة الرب.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -44357,7 +44357,7 @@
    "title": "س 008 دراسة انتقادية للأنواع الضرائب وأسس المحاسبة عليها وطريقة تحصيلها فى مصر فى العهد العثمانى د محمود المرسى لاشين",
    "author": "",
    "type": "prose",
-   "bytes": 156947,
+   "bytes": 149857,
    "path": "prose/س 008 دراسة انتقادية للأنواع الضرائب وأسس المحاسبة عليها وطريقة تحصيلها فى مصر فى العهد العثمانى د محمود المرسى لاشين.txt",
    "source_catalog": "https://archive.org/details/008_20250117",
    "title_source": "catalog"
@@ -46112,7 +46112,7 @@
    "title": "التحكم الالكترونى الكتاب الثانى",
    "author": "",
    "type": "prose",
-   "bytes": 105324,
+   "bytes": 99678,
    "path": "prose/التحكم الالكترونى الكتاب الثانى.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -46463,7 +46463,7 @@
    "title": "الاستشرلق الدراسات الاستشراقية للقرآن الكريم في رؤية إسلامية كتاب",
    "author": "",
    "type": "prose",
-   "bytes": 97387,
+   "bytes": 93207,
    "path": "prose/الاستشرلق الدراسات الاستشراقية للقرآن الكريم في رؤية إسلامية كتاب.txt",
    "source_catalog": "https://archive.org/details/0375Pdf_20180403",
    "title_source": "catalog"
@@ -46589,7 +46589,7 @@
    "title": "سلسلة بطاقات كتاب ـ التعريف بالكتب والمتون والمنظومات",
    "author": "",
    "type": "prose",
-   "bytes": 93525,
+   "bytes": 89316,
    "path": "prose/سلسلة بطاقات كتاب ـ التعريف بالكتب والمتون والمنظومات.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -46877,7 +46877,7 @@
    "title": "ثورة بوعمامة 1881- 1908 -ج1- (جانبها العسكري 1881- 1883) - د.عبد الحميد زوزو",
    "author": "aghiras",
    "type": "prose",
-   "bytes": 86241,
+   "bytes": 82938,
    "path": "prose/ثورة بوعمامة 1881- 1908 -ج1- (جانبها العسكري 1881- 1883) - د.عبد الحميد زوزو.txt",
    "source_catalog": "https://archive.org/details/1881-1908-1-1881-1883-.",
    "title_source": "catalog"
@@ -47336,7 +47336,7 @@
    "title": "استراتيجيات التسويق التنافسية 1085",
    "author": "",
    "type": "prose",
-   "bytes": 76764,
+   "bytes": 70364,
    "path": "prose/استراتيجيات التسويق التنافسية 1085.txt",
    "source_catalog": "https://archive.org/details/0557pdf1085",
    "title_source": "catalog"
@@ -47804,7 +47804,7 @@
    "title": "كتب الفيلسوف طه عبدالرحمان",
    "author": "azk",
    "type": "prose",
-   "bytes": 65020,
+   "bytes": 62136,
    "path": "prose/كتب الفيلسوف طه عبدالرحمان.txt",
    "source_catalog": "https://archive.org/details/1_20250101_20250101_1644",
    "title_source": "catalog"
@@ -47876,7 +47876,7 @@
    "title": "الأطماع الإسرائيلية في مياه نهر الأدرن، 1920 1967 علي علي محمد بدر",
    "author": "",
    "type": "prose",
-   "bytes": 63368,
+   "bytes": 60672,
    "path": "prose/الأطماع الإسرائيلية في مياه نهر الأدرن، 1920 1967 علي علي محمد بدر.txt",
    "source_catalog": "https://archive.org/details/1920-1967",
    "title_source": "catalog"
@@ -47957,7 +47957,7 @@
    "title": "دور مهارة القراءة في إعداد البحوث العلمي ( 1)",
    "author": "القراءة",
    "type": "prose",
-   "bytes": 62314,
+   "bytes": 60964,
    "path": "prose/دور مهارة القراءة في إعداد البحوث العلمي ( 1).txt",
    "source_catalog": "https://archive.org/details/1_20201215_20201215_2217",
    "title_source": "catalog"
@@ -48101,7 +48101,7 @@
    "title": "Abu Saad Shafiq Ur Rehman",
    "author": "Pakistan Journal of Islamic Research, Islamic Research Centre, Bahauddin Zakariya University, Multan, Pakistan.",
    "type": "prose",
-   "bytes": 59435,
+   "bytes": 56217,
    "path": "prose/Abu Saad Shafiq Ur Rehman.txt",
    "source_catalog": "https://archive.org/details/19AbuSaadShafiqUrRehman",
    "title_source": "catalog"
@@ -48767,7 +48767,7 @@
    "title": "أبحاث زراعية وصناعية استجابة شتلات البرتقال المحلي للري بالماء الممغنط والرش ببعض العناصر المغذية كتاب 41",
    "author": "",
    "type": "prose",
-   "bytes": 47248,
+   "bytes": 38713,
    "path": "prose/أبحاث زراعية وصناعية استجابة شتلات البرتقال المحلي للري بالماء الممغنط والرش ببعض العناصر المغذية كتاب 41.txt",
    "source_catalog": "https://archive.org/details/042pdf41",
    "title_source": "catalog"
@@ -48803,7 +48803,7 @@
    "title": "الدور الصليبي لهيئة الداوية في معركة حطين في عهد السلطان صلاح الدين الأيوبي ( 1119 1193م)",
    "author": "",
    "type": "prose",
-   "bytes": 46570,
+   "bytes": 43834,
    "path": "prose/الدور الصليبي لهيئة الداوية في معركة حطين في عهد السلطان صلاح الدين الأيوبي ( 1119 1193م).txt",
    "source_catalog": "https://archive.org/details/1119-1193",
    "title_source": "catalog"
@@ -48911,7 +48911,7 @@
    "title": "استراتيجية إدارة مخاطر الصيرفة الالكترونية محمد يدو وخالد قاشي 1105",
    "author": "",
    "type": "prose",
-   "bytes": 44000,
+   "bytes": 42749,
    "path": "prose/استراتيجية إدارة مخاطر الصيرفة الالكترونية محمد يدو وخالد قاشي 1105.txt",
    "source_catalog": "https://archive.org/details/0567pdf1105",
    "title_source": "catalog"
@@ -49577,7 +49577,7 @@
    "title": "اَلْـمَشْرَبُ الْهَنِــــــيِّ فِــي التَّوَسُّلِ بِآبَاءِ النَّبِـيِّ",
    "author": "",
    "type": "prose",
-   "bytes": 30542,
+   "bytes": 28939,
    "path": "prose/اَلْـمَشْرَبُ الْهَنِــــــيِّ فِــي التَّوَسُّلِ بِآبَاءِ النَّبِـيِّ.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -51638,7 +51638,7 @@
    "title": "رجيم انقاص 10 كيلو في اسبوعين",
    "author": "",
    "type": "prose",
-   "bytes": 13702,
+   "bytes": 13123,
    "path": "prose/رجيم انقاص 10 كيلو في اسبوعين.txt",
    "source_catalog": "https://archive.org/details/10_20200629_202006",
    "title_source": "catalog"
