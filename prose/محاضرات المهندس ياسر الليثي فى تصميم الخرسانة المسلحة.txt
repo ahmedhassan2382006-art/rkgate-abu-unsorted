@@ -1,0 +1,433 @@
+Introduction of Reinforced Concrete Design. 
+
+
+مقدمه تصميم المنشأت الخرسانيه المسلحه 
+
+
+YASSER 
+IF you download the Free APP. RC Structures |ELLEAmY) on your smart phone or tablet, 
+
+
+Introduction of Reinforced Concrete Design. Table of Contents. 
+Introduction. _ Page 2 
+Properties of plain concrete. _ Page 3 
+Properties of Steel == _ Page 5 
+
+
+Reinforcement in Beams. ._—————-—-- Page 8 
+
+
+© Copyright Eng. Yasser El-Leathy 2016 . All copyrights reserved. Reinforced Concrete Design Introduction, 
+Downloading or printing of these notes is allowed for personal use only. 
+
+
+Commercial use of these notes is not allowed. (www.yasserelleathy.com ) Page No. 1 
+
+
+0% 
+
+
+Introduction. . مفدمه‎ 
+
+
+تعريف تصميم المنشأت الخرسانيه المسلحه . 
+هو تحديد أنواع المواد المختلفه و أبعادها و وضعها سويا و تفصيلها بأشكال معينه 
+حتى يستطيع المنشاً مقاومه الاجهادات المتكونه عليه بأرخص الاسعار و بطريقه 
+أنهو تكرن مقرلة مقمارنا : 
+لتصمیم ی منشا (مبنی) خرسانه مسلحه یجب أن ندرس کلاً من : 
+-١‏ المواد المستخدمه فى بناء هذا المنشأً. (خرسانه مسلحه ) (خرسانه + حديد تسليح ) 
+۲- الاحمال الواقعه على هذا المنشاً . ( وزن الخرسانه و وزن الناس و وزن الاثاث و احمال الزلازل ا 
+۳- تأثير الانفعالات (ئ۸٠ناءه‏ و١‏ ٠n٠هاء)‏ الواقعه على عناصر المنشأً . 
+مثل عزوم الانحناء Bending ۸0n e۸۲(‏ ) و القوی العمودیھ ۱٥٣٣۵1 ۴٥۳۰۲(‏ ) ضغط أو شد 
+و قوی القص ( ٣٥۲٥e‏ ۲٦۸؟)‏ عزوم الالتواء ( )۲٥٣si0n 1 0ne۸‏ و القص الثاقب (unc nı9 5e »r(‏ 
+
+
+المبانى الخرسانيه بصفه عامه تتكون من أربعه عناصر إنشائيه هى : 
+
+
+. (Slabs) . البلاطات (الأسقف)‎ -١ 
+
+. (Beams) . الكمرات‎ -۲ 
+. (Columns) . الأعمده‎ -۳ 
+. (Footing or Foundations ) ° دelgقlاl‎ -< 
+
+
+و محتوی هذه المذكرات كله يتكلم عن التصمیم ( (s9۸‏ ) 
+و هو تصميم الأ ربع عناصر الإنشائيه (البلاطات و الكمرات و الاعمده و القواعد). 
+و معنی تصمیم أی عنصر إنشاش هو تحديد الأبعاد الخرسانيه له و تحديد كميه 
+و شكل حديد التسليح داخل الخرسانه . 
+Copyright Eng. Yasser El-Leathy 2016 . All copyrights reserved. Reinforced Concrete Design Introduction.‏ © 
+
+
+Downloading or printing of these notes is allowed for personal use only. 
+Commercial use of these notes is not allowed. (www.yasserelleathy.com ) Page No. 2 
+
+
+Properties of materials used in Reinforced Concrete. 
+قبل التصميم يجب أن ندرس خواص المواد المستخدمه فى الانشاء (الخرسانه المسلحه).‎ 
+
+
+. (Reinforced C€0ncrete) aحلسملا الخرسانه‎ 
+
+تتکون من ماده غير متجانسه هی الخرسانه ( زلط - رمل - أسمنت - ماء - اضافات ) 
+مدعمه بأسياخ من الحديد الصلب . 
+
+لذلك سيتم دراسه خواص الخرسانه و الحديد الصلب كلا على حده ثم ندرس خواص 
+الخرسانه المسلحه (الخرسانه + الحديد الصلب معا ) . 
+
+
+Properties of plain concrete. 
+. خواص الخرسانه العاديه‎ 
+
+
+الخرسانه هی عباره عن ماده غير متجانسه تتکون عاده من : 
+١‏ رکام کبیر ( زلط او کسر حجر او کسر حجر جیری او کسر طوب ...۰). 
+۲ رکام صغیر (رمل ) . 
+
+۴ے انف 
+
+ع ماء. 
+
+ه_ إضافات إن وجدت ( لتحسين خواص الخرسانه). 
+
+
+المقاومه الممیزه للخرسانه () Characteristic Strength.‏ 
+هى قيمه إجهاد الكسر للمكعب الخرسانى القياسى ٠۵. × ٠١٠× ۱0١(‏ ٣م‏ ) 
+
+بعد ۲۸ يوم من الصب بحيث ل تزيد نسبه إجهادات الكسر الأقل منه عن ۵× 
+و تعرف أيضاً ب ( رتبه الخرسانه). 
+
+
+Characteristic Strength is the compresswe strength of cubes 
+with (150x150 x150 mm®) at the age of 28 days below which no 
+more than Five percent of the test results are expected to Fail. 
+
+
+أى أنه إذا كان هناك ٠١١‏ مكعب خرسانى لنفس الخرسانه فإن المقاومه المميزه لهذه الخرسانه 
+هى إجهاد الكسر للمكعب الذى يوجد فقط ٠‏ إجهادات كسر أقل منه من ال ٠٠١‏ مكعب . 
+
+
+© Copyright Eng. Yasser El-Leathy 2016 . All copyrights reserved. Reinforced Concrete Design Introduction, 
+Downloading or printing of these notes is allowed for personal use only. 
+Commercial use of these notes is not allowed. (www.yasserelleathy.com ) Page No. 3 
+
+
+Stress (N\mm?) 
+
+
+0.002 0.003 
+
+
+Actual Stress—Strain Curve For concrete 
+in Compression. 
+
+
+۰ 0 ۰ ® 
+مقاومه الخرسانه للشد Fetr‏ 
+و هى أكبر مقاومه للخرسانه فى الشد واذا زاد اجماد الشد فى الخرسانه عن هذه القيمه تحدث شروخ فى الخرسانه 
+
+
+Cracking Tensile stress. (Concrete Tension Rupture) 
+
+
+Modulus of elasticity of concrete. (E)) ailwرخلا معاير مرونه‎ 
+
+
+stress 
+strain 
+
+
+8 
+Ec, = 4400 N Feu, [N\mm? 
+
+
+Ec, = modulus of elasticity Fetr 
+of concrete before cracking. 
+
+
+0.002 0.003 
+
+
+Eca= modulus of elasticity 
+of concrete after cracking. 
+
+
+حح ج ج ج ججج ج ج چ ص جڪ ج ج ص ڪڪ ڪي 
+Copyright Eng. Yasser El-Leathy 2016 . All copyrights reserved. Reinforced Concrete Design Introduction,‏ © 
+Downloading or printing of these notes is allowed for personal use only. P N‏ 
+Commercial use of these notes is not allowed. (www.yasserelleathy.com ) age No. 4‏ 
+
+
+خواص حديد التسليح . Properties of Steel.‏ 
+حديد التسليح عباره عن سبيكه من الحديد الصلب لها القدره على تحمل كلا من الشد و الضغط 
+و قوه تحمله للشد أعلى بكثير من الخرسانه لذا يوضع حديد التسليح فى أماكن الشد لتحمل الشد . 
+Jie stress (Fy)‏ إجهاد الخضوع 
+هو إجهاد الشد الذى تصبح عنده إستطاله الحديد غير طبيعيه 
+( أی تحدث له إستطاله کبیره و مفاجثه عند هذا الإجهاد). 
+
+
+Stress (Ten) 
+
+
+ultimate Stress (Fı) 
+. هو إجهاد الكسر ( القطع ) الذى يقطع عنده الحديد‎ 
+
+
+Type of Steel Fy mm Rar wra] Surface | phi | 
+1-Mild Steel (plain bars) Smooth 
+
+
+2801450 
+
+
+2-High strength Steel. 
+360\520 (Hot rolled Formed bars) 
+400)600 (Cold-worked Formed bars) 
+3-Hard wire steel welded wire Fabric. 
+450 \ 520 (welded wire mesh.) 
+
+
+Example. 
+2401350 معناها عدد 0 أسياخ قطر السيخ ۸ مم و نوع الحديد‎ 
+3601520 مم و نوع الحديد‎ ٠١ معناها عدد 1“ أسياخ قطر السيخ‎ |6 16 
+
+
+© Copyright Eng. Yasser El-Leathy 2016 . All copyrights reserved. Reinforced Concrete Design Introduction, 
+Downloading or printing of these notes is allowed for personal use only. 
+Commercial use of these notes is not allowed. (www.yasserelleathy.com ) Page No. S5 
+
+
+450/520 
+
+
+400/600 
+360/520 
+
+
+240/350 
+
+
+Strain 
+
+
+HH 
+0.002 
+
+
+Actual Stress—-Strain Curve For Steel in Tension 
+
+
+Modulus of elasticity of steel (Young’s Modules) (Eg) 
+
+
+Stress 
+stress 
+strain 
+5 
+N\mm® 
+Eş =2 «10 | (N\mr*) 
+For all types of steel Es 
+Strain 
+© Copyright Eng. Yasser El-Leathy 2016 . All copyrights reserved. Reinforced Concrete Design Introduction, 
+Downloading or printing of these notes is allowed for personal use only. Page No. 6 
+
+
+Commercial use of these notes is not allowed. (www.yasserelleathy.com ) 
+
+
+Steel bars user in Egypt. 
+٠ أسياخ الحديد المستخدمه فى مصر‎ 
+
+
+مصانع حديد التسليح الموجوده فى مصر حالياً تنتح سبائك من الصلب 
+أشمرها (3601520) & (2401350) 
+
+
+و عاده حدید (2401350) یکون حدید املس و على شکل لفف 
+
+
+و عاده حدید (3601520) یکون حدید مشرشر و على شکل خرطوشه 
+و عاده يكون طول السيخ الخارج من المصذع ١١‏ متر. ۹ 
+و لکن یتم ثنیه فی المصنع على شکل خرطوشه حتی يسهل نقله . ن 
+
+
+و من الممكن فى المشاريع الكبيره اذا احتجنا أسياخ أطول من ۱۲ متر . 
+نعمل وصله فی الحدید ( ٤٥٤1مر٤)‏ 
+أو من الممكن عمل طلبات خاصه ( ٠٣٤١١‏ 1٠ءءم)‏ من المصنع حتى طول .ع متر. 
+
+
+و تنتج المصانع أقطار مختلفه من أسياخ التسليح من أشهرها 
+
+
+حح ج ج ص ججج ج چ ص ج ج ص جح ج ي و 
+Copyright Eng. Yasser El-Leathy 2016 . All copyrights reserved. Reinforced Concrete Design Introduction,‏ © 
+Downloading or printing of these notes is allowed for personal use only.‏ 
+Commercial use of these notes is not allowed. (www.yasserelleathy.com ) Page No. 7‏ 
+
+
+Retnforcement in Beams. 
+
+
+عند حدوث شد فى الخرسانه . 
+
+مثلاًَ مثل الكمرات عند حدوث عزوم ilحliء (Bending M10 ment)‏ 
+
+تكون فى الكمره منطقه عليها ضغط و منطقه أخرى عليها شد . 
+
+و لأن الخرسانه ضعيفه فى الشد تبدأً فى حدوث شروخ من جهه الشد و تبداأً جزيئات الخرسانه 
+فى البعد عن بعضها و يبدأ الشرخ فى الزياده فى الطول و العرض إلى أن تنهار الكمره . 
+
+
+ma — 
+
+
+کمره خرسانه بدون تسلیح کمره خرسانه بدون تسلیح 
+بعد وضع أحمال عليها قبل وضع أحمال عليما 
+
+
+لكن اذا تم وضع أسياخ حديد فى منطقه الشد فيحدث تشرخ فى الخرسانه ايضا 
+
+فى منطقه الشد و مع بدء أول شرخ يحدث شد على الحديد أيضاً و لكن لأن حديد الصلب 
+قوى التحمل فى الشد و لأن قوه التماسك كبيره بين الحديد و الخرسانه (أى لا يحدث 
+إنزلاق للخرسانه ) فلا يزيد عرض أو طول الشرخ . 
+
+و لكن تتكون عدد أكبر من الشروخ الصغيره فقط و هذا أفضل و يمذع انهيار الكمره . 
+
+
+أسباب اختيار الحديد الصلب كمعدن لتسليح الخرسانه . 
+-١‏ لقوه مقاومه الشد للحديد . 
+۲- لقوه التماسك بين الحديد و الخرسانه . 
+-٣۳‏ لقرب معامل التمدد الحرارى لكل من الحديد و الخرسانه فلا يحدث إنفصال 
+بینهم عنك تغير درجة الحراره . 
+
+
+حح ج ج حص ججج ج ص جڪ ج ص جڪ صي 
+Copyright Eng. Yasser El-Leathy 2016 . All copyrights reserved. Reinforced Concrete Design Introduction,‏ © 
+
+Downloading or printing of these notes is allowed for personal use only. 
+
+Commercial use of these notes is not allowed. (www.yasserelleathy.com ) Page No. 8 
+
+
+أماكن التسليح الرثيسى فى الكمرات . (بدون تفاصيل) 
+عند وضع أحمال على الكمره يحدث لها ( 0۸٠٠ء26/1)‏ و ينتج عنه عزوم إنحناء 
+Bening Moment (‏ ) و ستتکون مناطق فی الکمره یوجد علیها شد و أخری ضغط. 
+و تکون جهه الشد داشا هی جمه ال )/۸n07۸e۸(‏ . 
+و لأنه يجب وضع حديد التسليح الرثيسى جهه الشد » أى يجب وضع الحديد 
+الرئیسی جھە ال )mn0ne۸(‏ . 
+
+
+1— Simple Beam. 
+
+
+اسی| مچ 
+
+
+Deflection 
+
+
+Main Reinforcement 
+مكان حديد التسليح الرثيسى‎ 
+
+
+2- Beam with cantilever. 
+
+
+Deflection 
+
+
+Main Reinforcement |‏ | 
+مكان حديد التسليح الرثيسى ا.- 
+
+
+© Copyright Eng. Yasser El-Leathy 2016 . All copyrights reserved. 
+Downloading or printing of these notes is allowed for personal use only. 
+Commercial use of these notes is not allowed. (www.yasserelleathy.com ) Page No, 9 
+
+
+Reinforced Concrete Design Introduction. 
+
+
+3— Beam with two cantilevers. 
+
+
+سد سد 
+= 3 
+TY e‏ ا | | 
+B.M.D‏ 
+
+
+Deflection 
+
+
+| | | | 
+_._ Main Reinforcement _l-_. 
+
+
+مكان حديد التسليح الرثيسى 
+
+
+حاله خاصه .۰ 
+اذا كان طول ال (٣ءا٥1٤۸»٠)‏ كبير نسبيا بالنسبه إلى البحر الذى فى المنتصف . 
+
+
+أو الاحمال عليه كبيره » فمن الممكن أن کون کل ال ).0٥۳۸٤۸٤(‏ على الكمره كله 
+فى المنطقه العلوي | 
+
+
+Deflection 
+
+
+1 Main Reinforcement | 
+
+
+مكان حديد التسليح الرثيسى 
+
+
+© Copyright Eng. Yasser El-Leathy 2016 . All copyrights reserved. Reinforced Concrete Design Introduction, 
+Downloading or printing of these notes is allowed for personal use only. 
+
+
+Commercial use of these notes is not allowed. (www.yasserelleathy.com ) Page No. 10 
+
+
+Limits states Design Method. 
+
+
+التصميم بطريقه حالات الحدود . 
+Design using Limits states Design Method. (L.S.D.M.)‏ 
+يتم التصميم بحيث نضمن أن المنشاً لن يتعدى أى حاله من حالات الحدود التاليه : 
+
+
+1 - Ultimate Strength Limit State. ۰. حد المقاومه القصوى‎ -١ 
+. اذا تعدت الاجهادات حدود المقاومه القصوى للمواد ممكن بعدها ان يحدث انهيار‎ 
+
+
+۲- حد الا ستقرار . 2-Stability Limit State.‏ 
+لا ستقرار المنشاً توجد عده عوامل يجب التأكد انها لن تزيد عن الحد الاقصى لها 
+
+مثل الانبعاج ( وا (Buck‏ و مثل الانقلاب ) (Overturning‏ 
+
+و مثل الانزلاق ( وم أل:1؟) و مثل الرفع لاعلی ( f٤‏ عام € ) 
+
+اذا كانت اى حاله من الحالات السابقه تعدت الحد الاقصى لها 
+
+ممكن بعدها أن يحدث أنهيار للمنشاً ناتج عن عدم الاتزان . 
+
+
+3 -Serviceability Limit State. ٠ حد التشغيل‎ -٣ 
+: و هی حدود مثل‎ 
+
+حد التشكيل و llترخيp Deformation & Deflection Limit State.‏ 
+حد التشرخ . Cracking Limit State.‏ 
+اذا زاد مقدار التشكيل و الترخيم او عرض الشروخ عن حدود التشغيل 
+
+سيؤثر ذلك على استخدام عناصر المنشاً و فى بعض الاحيان يؤثر على سلامته . 
+
+
+ح ج ج ص ججج ج ج چ ص جڪ ج جڪ ج جڪ ڪي 
+Copyright Eng. Yasser El-Leathy 2016 . All copyrights reserved. Reinforced Concrete Design Introduction,‏ © 
+Downloading or printing of these notes is allowed for personal use only.‏ 
+Commercial use of these notes is not allowed. (www.yasserelleathy.com ) Page No. 11‏ 
+
+
